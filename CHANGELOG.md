@@ -1,5 +1,16 @@
 # What's new in Atrium
 
+## 1.7 · 28 November 2026
+
+Whisper dictation, network speed and a tidier Settings window.
+
+- **Whisper for dictation.** Settings › Dictation › Speech Engine can now use Whisper instead of Apple's engine. Whisper is OpenAI's open speech model, and it runs on your Mac. It is more accurate with accents, noisy rooms, names and technical words, and it can tell which language you're speaking. Choose a model to suit your Mac: **Base** (148 MB) for older Macs or little free space, **Large v3 Turbo Compact** (574 MB) for most people, or **Large v3 Turbo** (1.6 GB, recommended) for the best accuracy. Models download only when you click Download, and you can remove them again. Apple's engine is still the default, and audio is never saved or sent anywhere.
+- **Network speed.** The menu bar panel shows your download and upload speed. Click it to open Activity Monitor's Network tab. You can also show the speed in the menu bar.
+- **Choose the panel's sections.** Settings › Menu Bar › Panel Sections lets you hide sections you don't use, and drag them into the order you like.
+- **Smaller Keep Awake.** Keep Awake is now one line in the panel, with a pop-up for how long. In the compact panel, Type, Dictate and Keep Awake sit in the same grid as the readings.
+- **Settings, rearranged.** Dictation and Keep Awake have their own pages in the sidebar. Panel size has moved to General, and General › Permissions shows at a glance which permissions Atrium has. Settings also has a new Atrium header.
+- **Settings stays in front.** Using the menu bar panel no longer sends the Settings window behind other apps.
+
 ## 1.6.1 · 28 November 2026
 
 Fixes for dictation and Type.

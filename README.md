@@ -36,7 +36,7 @@ It looks and behaves like part of macOS: system styles, no Dock icon, nothing in
 
 - **Inline suggestions.** Grey words appear right after the last word you typed, in Mail, Notes, Slack, Word, your browser and nearly everywhere else. Press **Tab** to take the next word, or **⌥Tab** to take the whole suggestion. If Atrium can't tell exactly where your text ends, it shows nothing rather than something in the wrong place.
 - **Proofread.** Select text and press **⌃⌥⌘G**. Corrections appear in place, the old words struck through and the new ones underlined.
-- **Dictation.** Turn it on in Settings › Type › Dictation. Click in any text box, press **⌃⌥⌘T** (or hold **Right Option**) and speak. Your words go in when you finish, and **Esc** cancels. Speech is turned into text on your Mac by Apple's speech engine, and um, er and repeated words are tidied away, with **Use What I Said** to put back exactly what you said.
+- **Dictation.** Turn it on in Settings › Dictation. Click in any text box, press **⌃⌥⌘T** (or hold **Right Option**) and speak. Your words go in when you finish, and **Esc** cancels. Speech is turned into text on your Mac by Apple's speech engine, or by Whisper if you download one of its models in Settings › Dictation › Speech Engine. Um, er and repeated words are tidied away, with **Use What I Said** to put back exactly what you said.
 - **Writing Tools.** Select text and press **⌃⌥⌘W** to rewrite it as Professional, Friendly, Formal or Concise, or to restructure, pull out key points, summarise or compose from a request. **Replace** puts the result in place of your selection.
 - **Per-app tone.** Give each app or website its own tone (Casual, Neutral, Formal or your own words), so suggestions in Slack sound different from suggestions in Outlook.
 - **Your rules.** Turn Type off for any app or website, add your own instructions, and see how many words Atrium has completed for you. Type waits until you start typing on a new line before it suggests anything.
@@ -69,11 +69,11 @@ It looks and behaves like part of macOS: system styles, no Dock icon, nothing in
   <img src="docs/images/menubar-item.png" height="54" alt="Atrium's readings in the menu bar">
 </p>
 
-- **Pick what shows.** CPU, memory, disk and battery, in the order you like, as a symbol and value, the value alone or a small graph. Settings has a live preview.
+- **Pick what shows.** CPU, memory, disk, battery and network speed, in the order you like, as a symbol and value, the value alone or a small graph. Settings has a live preview.
 - **One click for more.** The panel shows each reading with two minutes of history, per-core load, battery health, cycles and temperature, and any plugged-in drives with an Eject button. Click CPU or Memory to open Activity Monitor on that tab, or Disk to open Storage in System Settings.
 - **App-hog warning.** When an app uses lots of CPU for minutes on end, or too much memory while memory is tight, Atrium shows an orange dot and offers to quit it.
-- **Keep Awake.** One switch in the panel stops your Mac and display from sleeping for 15 minutes, an hour, two hours, until morning or until you turn it off, with a cup in the menu bar showing the time left. Settings › General › Keep Awake can also keep it on while Atrium records or while chosen apps are open, and it stops by itself when the battery runs low.
-- **Full or compact.** Settings › Menu Bar › Panel size › Compact gives a smaller panel in the style of Control Center, with ring gauges and round buttons for Type, Keep Awake and Dictate.
+- **Keep Awake.** One switch in the panel stops your Mac and display from sleeping for 15 minutes, an hour, two hours, until morning or until you turn it off, with a cup in the menu bar showing the time left. Settings › Keep Awake can also keep it on while Atrium records or while chosen apps are open, and it stops by itself when the battery runs low.
+- **Full or compact.** Settings › General › Panel size › Compact gives a smaller panel in the style of Control Center, with ring gauges and round buttons for Type, Keep Awake and Dictate.
 - **Your buttons, your order.** Drag the screenshot buttons in Settings › Menu Bar › Screenshot Buttons into the order you like, or hide the ones you don't use.
 
 <table>
@@ -100,7 +100,7 @@ These keys work everywhere. You can change any of them in Settings.
 | **Tab** / **⌥Tab** | Take the next word / the whole grey suggestion |
 | **⌃⌥⌘G** | Proofread the selected text |
 | **⌃⌥⌘W** | Writing Tools for the selected text |
-| **⌃⌥⌘T**, or hold **Right Option** | Dictate (turn it on first in Settings › Type › Dictation) |
+| **⌃⌥⌘T**, or hold **Right Option** | Dictate (turn it on first in Settings › Dictation) |
 | **⌃⌥⌘4** | Area screenshot |
 | **⌃⌥⌘3** | Full screen screenshot |
 | **⌃⌥⌘S** | Scrolling screenshot |
@@ -119,7 +119,7 @@ Atrium does its work on your Mac. Nothing you type and nothing you capture is se
 | **Suggestions and Writing Tools** | Run on a language model on your Mac ([Gemma](https://ai.google.dev/gemma), through [llama.cpp](https://github.com/ggml-org/llama.cpp)). Atrium downloads the model once, during setup. After that, Type works with no internet connection. |
 | **Reading what you type** | Atrium uses macOS Accessibility to see the text around the cursor, so it can suggest the next words. Atrium stays out of password fields. |
 | **Typing history** | Kept on your Mac, encrypted, to make suggestions more personal. You can see it, delete it or turn it off in Settings › Type. |
-| **Dictation (optional)** | Off until you turn it on. Apple's speech engine turns your voice into text on your Mac. macOS downloads its speech model once per language, the first time you dictate. Audio is never saved or sent anywhere, and dictation stays out of password fields. |
+| **Dictation (optional)** | Off until you turn it on. Apple's speech engine turns your voice into text on your Mac. macOS downloads its speech model once per language, the first time you dictate. If you choose Whisper instead, its model downloads from Hugging Face only when you click Download. Audio is never saved or sent anywhere, and dictation stays out of password fields. |
 | **Screenshots and search** | Saved where you choose. Text search uses Apple's on-device Vision framework. |
 | **iCloud sync (optional)** | Settings can sync between your Macs through your own iCloud account. Typing-history sync is a separate switch, off by default, and is end-to-end encrypted. |
 | **Crash reports (optional)** | Off until you turn them on in Settings › General. If Atrium crashes, the report stays on your Mac and Atrium shows it to you next time. Nothing is sent unless you choose **Open on GitHub…** and submit the issue yourself. A report never includes what you type, what's on screen or your Type history. |
@@ -153,4 +153,4 @@ See the [release notes](https://github.com/pat1990r/Atrium-releases/releases) fo
 
 Found a problem or have an idea? [Open an issue](https://github.com/pat1990r/Atrium-releases/issues), or use **Report a Problem** in Settings › About. If you turn on crash reports, Atrium also offers to fill in the issue for you after a crash.
 
-<sub>Atrium uses llama.cpp (MIT), Gemma (Apache 2.0) and Sparkle (MIT). Full licences are in Settings › About.</sub>
+<sub>Atrium uses llama.cpp (MIT), Gemma (Apache 2.0), whisper.cpp (MIT), Whisper (MIT) and Sparkle (MIT). Full licences are in Settings › About.</sub>
