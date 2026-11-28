@@ -1,0 +1,44 @@
+# What's new in Atrium
+
+## 1.4.1 · 28 November 2026
+
+A fix for Type.
+
+- **Suggestions no longer stop in an app.** If macOS stopped answering when Atrium read the screen (for example when the Screen Recording permission needed renewing), suggestions in that app could stop until Atrium was quit. Atrium now waits at most 1.5 seconds, carries on with what it can already see, and keeps suggesting.
+
+## 1.4 · 28 November 2026
+
+The biggest update yet: a better menu bar, searchable screenshots, saved styles, per-app tone and screen recording.
+
+### Menu bar
+- **Battery reading.** Battery joins CPU, memory and disk, drawn like Apple's own icon, showing the percentage, the time left or the icon alone.
+- **More in the panel.** A battery section with health, cycles, charging watts and temperature, and your plugged-in drives with an Eject button.
+- **Click through.** Click a section of the panel to open Activity Monitor, Storage, Battery settings or the drive in Finder.
+- **App-hog warning.** If an app uses a lot of CPU for minutes on end, or too much memory while memory is tight, an orange dot appears in the menu bar and the panel offers **Quit** or **Ignore This App**. Turn it off, or turn on a notification, in Settings › Menu Bar › App warnings.
+
+### Screenshots
+- **Search your screenshots** by the words on them. Press ⌃⌥⌘L or use the panel's Search button. Atrium reads the text on your Mac with Apple's Vision. A switch in Settings › Screenshots can include every picture in your screenshots folder.
+- **Hide Personal Info.** One click in the editor, or on the capture thumbnail, covers email addresses, phone numbers, card numbers and street addresses. Untick any you want to keep, and pick pixelate or a black bar.
+- **Saved styles.** Save the look of an arrow, box, text and more as a style, and pick it with keys 1 to 9. Styles sync between your Macs with your settings.
+- **Screen recording.** Press ⌃⌥⌘5 to record a window, an area or the whole screen, with clicks shown and optional microphone and Mac sound. A red stop button with the time sits in the menu bar. When you stop, trim the clip and save or copy it as MP4 or GIF, with the size shown before you save.
+
+### Type
+- **Per-app tone.** Give each app or website its own tone (Casual, Neutral, Formal or your own words) in Settings › Type › Apps and Websites. It shapes both suggestions and Writing Tools, and that app's tone is offered first.
+
+> Atrium 1.4 asks for the microphone only if you turn it on for a recording.
+
+## 1.0.2 · 28 November 2026
+
+- **Sync with iCloud.** Your settings can now follow you between Macs through your own iCloud account. Turn it on in Settings › General.
+- **Typing-history sync.** An optional, separate switch in Settings › Type › History shares your typing history between your Macs, end-to-end encrypted. It's off unless you turn it on.
+
+## 1.0.1 · 28 November 2026
+
+The first public release of Atrium.
+
+- **Type**: grey suggestions as you type in any app, from a language model on your Mac. Tab takes a word, ⌥Tab the whole suggestion.
+- **Proofread** (⌃⌥⌘G) and **Writing Tools** (⌃⌥⌘W) for any selected text.
+- **Screenshots**: area, window, screen, delayed and scrolling capture, text and QR reading, pins, ruler, colour picker and an editor with tools in the title bar.
+- **Menu bar stats**: CPU, memory and disk in the style and order you choose, with a panel of history and per-core load.
+- **A short setup guide** for permissions, the model download and opening at login.
+- **Automatic updates** from this page.
