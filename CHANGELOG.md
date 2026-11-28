@@ -1,5 +1,15 @@
 # What's new in Atrium
 
+## 1.6 · 28 November 2026
+
+Dictation, Keep Awake and a compact menu bar panel.
+
+- **On-device dictation.** Turn it on in Settings › Type › Dictation, click in any text box and press ⌃⌥⌘D (or hold Right Option), then speak. Your words go in where you were typing when you finish, and Esc cancels. Speech is turned into text on your Mac by Apple's speech engine. Audio is never saved or sent anywhere.
+- **Light tidy-up.** Dictation takes out um and er and repeated words, and adds a capital and a full stop. A note shows what changed, with **Use What I Said** to put back exactly your words. You can turn it off, or have it rewritten in the app's tone.
+- **Keep your Mac awake.** A Keep Awake switch in the menu bar panel stops your Mac and display from sleeping for 15 minutes, an hour, two hours, until morning or until you turn it off. A cup in the menu bar shows the time left. Settings › General › Keep Awake can keep it on while Atrium records or while chosen apps are open, and it stops by itself when the battery runs low.
+- **Compact panel.** Settings › Menu Bar › Panel size › Compact gives a smaller panel in the style of Control Center, with ring gauges for CPU, memory, disk and battery, and round buttons for Type, Keep Awake and Dictate.
+- **Arrange the screenshot buttons.** Drag the buttons in Settings › Menu Bar › Screenshot Buttons into the order you like, or hide the ones you don't use.
+
 ## 1.5 · 28 November 2026
 
 Crash reports, if you want them.
