@@ -1,5 +1,13 @@
 # What's new in Atrium
 
+## 1.8 · 28 November 2026
+
+Better, smaller models for Type, and a choice of model for your Mac.
+
+- **Choose Type's model.** Settings › Type › Language Model now offers **Balanced** (MiniCPM5 2B, 1.6 GB, recommended), which gives suggestions as good as before at half the size and about twice as fast, and **Sharper** (Qwen 3.5 4B, 2.7 GB), which guesses your next words right more often. If you already have Gemma 4 E2B, you can keep using it. Click a model to download it and switch, and remove the ones you don't use.
+- **Writing Tools with Apple Intelligence.** When Apple Intelligence is on, Writing Tools uses Apple's own model on your Mac, with nothing to download. Otherwise you can download Qwen 3.5 4B, which keeps names, times and numbers exactly as you wrote them.
+- **Still private.** Every model runs on your Mac. Nothing you type is sent anywhere.
+
 ## 1.7 · 28 November 2026
 
 Whisper dictation, network speed and a tidier Settings window.
