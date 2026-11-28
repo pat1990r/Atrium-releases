@@ -1,5 +1,13 @@
 # What's new in Atrium
 
+## 1.4.3 · 28 November 2026
+
+A tidier Settings window.
+
+- **Screenshots settings work like Type's.** Capture, After Capture, Editor, Search, Recording and Shortcuts are now rows that open their own page, with a Back button (or ⌘[). The Screen Recording permission sits at the top.
+- **Clearer wording everywhere.** Every Settings page, the welcome guide and the permission messages have been reworded to be shorter and more consistent. Longer privacy details now sit behind a Learn More button.
+- **Fixes.** The Settings window no longer says "Untitled" when it opens on Screenshots, and Settings no longer quits when you switch straight between an open Type page and an open Screenshots page.
+
 ## 1.4.2 · 28 November 2026
 
 A fix for Screenshots.
