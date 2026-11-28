@@ -1,5 +1,13 @@
 # What's new in Atrium
 
+## 1.6.1 · 28 November 2026
+
+Fixes for dictation and Type.
+
+- **New dictation shortcut.** Dictation now starts and stops with ⌃⌥⌘T, because ⌃⌥⌘D is already the countdown screenshot's key. If a shortcut you choose is already taken, Settings › Type › Dictation now tells you. If you free the key somewhere else, dictation picks it up straight away.
+- **The shortcut stops dictation reliably.** Pressing the shortcut again now always ends listening and puts your words in. Holding Right Option to talk still works the same.
+- **No suggestions on an empty line.** After you press Return, Type now waits until you start typing on the new line before it suggests anything.
+
 ## 1.6 · 28 November 2026
 
 Dictation, Keep Awake and a compact menu bar panel.
