@@ -1,5 +1,11 @@
 # What's new in Atrium
 
+## 1.4.2 · 28 November 2026
+
+A fix for Screenshots.
+
+- **Capture Atrium's own windows.** Settings, the editor, the trim and search windows and the menu bar panel can now be screenshotted and recorded with Atrium, and the window picker offers them. Only the things that never belong in a picture stay out: the selection overlay, countdown, scrolling outline, capture thumbnails, the record bar and Type's grey suggestion.
+
 ## 1.4.1 · 28 November 2026
 
 A fix for Type.
