@@ -116,7 +116,7 @@ Atrium does its work on your Mac. Nothing you type and nothing you capture is se
 
 | | What happens |
 |---|---|
-| **Suggestions and Writing Tools** | Run on a language model on your Mac ([Gemma](https://ai.google.dev/gemma), through [llama.cpp](https://github.com/ggml-org/llama.cpp)). Atrium downloads the model once, during setup. After that, Type works with no internet connection. |
+| **Suggestions and Writing Tools** | Run on a language model on your Mac (MiniCPM5 or Qwen 3.5, through [llama.cpp](https://github.com/ggml-org/llama.cpp)), or on Apple Intelligence for Writing Tools. Atrium downloads the model once, during setup. After that, Type works with no internet connection. |
 | **Reading what you type** | Atrium uses macOS Accessibility to see the text around the cursor, so it can suggest the next words. Atrium stays out of password fields. |
 | **Typing history** | Kept on your Mac, encrypted, to make suggestions more personal. You can see it, delete it or turn it off in Settings › Type. |
 | **Dictation (optional)** | Off until you turn it on. Apple's speech engine turns your voice into text on your Mac. macOS downloads its speech model once per language, the first time you dictate. If you choose Whisper instead, its model downloads from Hugging Face only when you click Download. Audio is never saved or sent anywhere, and dictation stays out of password fields. |
@@ -131,7 +131,7 @@ macOS asks for two permissions during setup: **Accessibility** (for Type) and **
 
 1. Download **Atrium-x.y.z.dmg** from the [latest release](https://github.com/pat1990r/Atrium-releases/releases/latest) (under **Assets**).
 2. Open it and drag **Atrium** into **Applications**.
-3. Open Atrium from Applications. A short guide walks you through the two permissions, downloads the language model (about 3.4 GB) and shows you a first suggestion.
+3. Open Atrium from Applications. A short guide walks you through the two permissions, downloads the language model (about 1.6 GB) and shows you a first suggestion.
 
 Atrium is signed with an Apple Developer ID and notarised by Apple, so it opens without warnings.
 
@@ -143,7 +143,7 @@ Atrium updates itself. It checks this page once a day and offers new versions as
 
 - **macOS 26 Tahoe** or later
 - A Mac with **Apple silicon** recommended, for fast suggestions
-- About **4 GB** of free space for the suggestions model, plus about **3 GB** more if you add the Writing Tools model
+- About **2 GB** of free space for the suggestions model (3 GB for the Sharper one), plus about **3 GB** more if you add a Writing Tools model instead of using Apple Intelligence
 
 ## What's new
 
@@ -153,4 +153,4 @@ See the [release notes](https://github.com/pat1990r/Atrium-releases/releases) fo
 
 Found a problem or have an idea? [Open an issue](https://github.com/pat1990r/Atrium-releases/issues), or use **Report a Problem** in Settings › About. If you turn on crash reports, Atrium also offers to fill in the issue for you after a crash.
 
-<sub>Atrium uses llama.cpp (MIT), Gemma (Apache 2.0), whisper.cpp (MIT), Whisper (MIT) and Sparkle (MIT). Full licences are in Settings › About.</sub>
+<sub>Atrium uses llama.cpp (MIT), MiniCPM5, Qwen 3.5 and Gemma (Apache 2.0), whisper.cpp (MIT), Whisper (MIT) and Sparkle (MIT). Full licences are in Settings › About.</sub>
