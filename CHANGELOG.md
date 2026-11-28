@@ -1,5 +1,12 @@
 # What's new in Atrium
 
+## 1.5 · 28 November 2026
+
+Crash reports, if you want them.
+
+- **Optional crash reports.** Turn on Settings › General › Crash Reports and, if Atrium ever crashes, it keeps the details on your Mac. The next time it opens, it shows you the report and offers **Open on GitHub…**, which fills in an issue on this page for you to read and submit. Nothing is sent unless you submit it.
+- **Private by design.** A report only holds the Atrium and macOS versions and where in Atrium the crash happened. It never includes what you type, what's on screen or your Type history. Crash reports are off until you turn them on.
+
 ## 1.4.3 · 28 November 2026
 
 A tidier Settings window.
