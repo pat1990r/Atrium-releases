@@ -37,7 +37,7 @@ It looks and behaves like part of macOS: system styles, no Dock icon, nothing in
 - **Inline suggestions.** Grey words appear right after the last word you typed, in Mail, Notes, Slack, Word, your browser and nearly everywhere else. Press **Tab** to take the next word, or **⌥Tab** to take the whole suggestion. If Atrium can't tell exactly where your text ends, it shows nothing rather than something in the wrong place.
 - **Proofread.** Select text and press **⌃⌥⌘G**. Corrections appear in place, the old words struck through and the new ones underlined.
 - **Dictation.** Turn it on in Settings › Dictation. Click in any text box, press **⌃⌥⌘T** (or hold **Right Option**) and speak. Your words go in when you finish, and **Esc** cancels. Speech is turned into text on your Mac by Apple's speech engine, or by Whisper if you download one of its models in Settings › Dictation › Speech Engine. Um, er and repeated words are tidied away, with **Use What I Said** to put back exactly what you said.
-- **Writing Tools.** Select text and press **⌃⌥⌘W** to rewrite it as Professional, Friendly, Formal or Concise, or to restructure, pull out key points, summarise or compose from a request. **Replace** puts the result in place of your selection.
+- **Writing Tools.** Select text and press **⌃⌥⌘E** to rewrite it as Professional, Friendly, Formal or Concise, or to restructure, pull out key points, summarise or compose from a request. **Replace** puts the result in place of your selection.
 - **Per-app tone.** Give each app or website its own tone (Casual, Neutral, Formal or your own words), so suggestions in Slack sound different from suggestions in Outlook.
 - **Your rules.** Turn Type off for any app or website, add your own instructions, and see how many words Atrium has completed for you. Type waits until you start typing on a new line before it suggests anything.
 
@@ -99,10 +99,11 @@ These keys work everywhere. You can change any of them in Settings.
 |---|---|
 | **Tab** / **⌥Tab** | Take the next word / the whole grey suggestion |
 | **⌃⌥⌘G** | Proofread the selected text |
-| **⌃⌥⌘W** | Writing Tools for the selected text |
+| **⌃⌥⌘E** | Writing Tools for the selected text |
 | **⌃⌥⌘T**, or hold **Right Option** | Dictate (turn it on first in Settings › Dictation) |
 | **⌃⌥⌘4** | Area screenshot |
 | **⌃⌥⌘3** | Full screen screenshot |
+| **⌃⌥⌘W** | Screenshot of any window |
 | **⌃⌥⌘S** | Scrolling screenshot |
 | **⌃⌥⌘O** | Copy the text (or QR code) from part of the screen |
 | **⌃⌥⌘L** | Search your screenshots |

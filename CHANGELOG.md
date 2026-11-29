@@ -1,5 +1,13 @@
 # What's new in Atrium
 
+## 1.8.1 · 29 November 2026
+
+More reliable scrolling screenshots, and a new key for Writing Tools.
+
+- **Scrolling screenshots reach the bottom.** Automatic scrolling no longer stops part way down a page or just short of the end. It also waits for each part of the page to finish drawing, so text and pictures aren't cut off or left blank. Captures take about a second longer.
+- **Clearer size limit.** If a very long page reaches the maximum height, Atrium now says so and tells you where to raise it: Settings › Screenshots › Maximum height.
+- **Writing Tools is now ⌃⌥⌘E.** ⌃⌥⌘W was also the key for a screenshot of any window, so Writing Tools has moved. If you had ⌃⌥⌘W saved for Writing Tools, it moves to ⌃⌥⌘E by itself.
+
 ## 1.8 · 28 November 2026
 
 Better, smaller models for Type, and a choice of model for your Mac.
