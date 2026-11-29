@@ -1,5 +1,18 @@
 # What's new in Atrium
 
+## 1.8.3 · 29 November 2026
+
+A full check of Atrium's code, so it is quicker and steadier.
+
+- **No more freezes when you turn Type off.** Switching Type off, choosing another model or quitting no longer makes Atrium stop responding while the model unloads, even when Writing Tools is in the middle of writing.
+- **Snappier Type.** Spelling checks, your typing history and Atrium's own housekeeping no longer slow down each key you press. An app that stops responding can no longer hold up suggestions for seconds, and long messages in Slack, Chrome and other web apps need less work per key. Tab now only accepts a suggestion you can actually see.
+- **Safer hiding in the editor.** A Hide box set to Text only now keeps the text hidden when you move, resize or crop, and choosing Remove on a Hide box really removes what was under it.
+- **Each editor window on its own.** With two screenshots open, ⌘S, ⌘C and Print now act only on the window you're in. Atrium also asks before closing a picture with unsaved changes, and a save that failed no longer counts as saved.
+- **Faster screenshots and search.** Captures across several displays and the window picker are quicker, and one display that fails no longer stops the capture. Search Screenshots stays smooth while you type, and turning search off really deletes what it read. Very tall scrolling screenshots use about half the memory.
+- **Steadier recordings.** Saving a long recording no longer loads it all into memory, a recording stops cleanly if its window closes, and the before-and-after GIF is made without holding up the app.
+- **Menu bar readings keep going.** A network drive that stops answering can no longer freeze the numbers in the menu bar, and Atrium checks running apps and the battery with less work.
+- **Settings sync fixed.** Settings changed on another Mac now take effect, instead of being overwritten by this Mac's old values.
+
 ## 1.8.2 · 29 November 2026
 
 A polish pass, so nothing is cut off anywhere.
