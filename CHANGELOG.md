@@ -10,6 +10,16 @@ A polish pass, so nothing is cut off anywhere.
 - **Tidier Settings.** Type's overview shows the language model you are actually using. Site names under Type › Apps and Websites no longer break in the middle, and About › Licences reads more neatly.
 - **Smaller fixes.** Search Screenshots keeps its buttons whole at its smallest size, and the ring around the chosen colour in the editor is no longer clipped.
 
+## 1.8.2 · 29 November 2026
+
+Nothing cut off, on any screen.
+
+- **The editor's options fit.** The strip under the toolbar no longer cuts off at either end. In a narrower window it keeps the tool's name and the Head, Ends and Path labels, and puts your saved styles in one menu.
+- **The menu bar panel fits a small screen.** With lots of sections switched on, the panel now stops at the bottom of the screen and scrolls, instead of running off it. Screenshot buttons wrap onto a second line rather than pushing the panel sideways, and long Wi-Fi and drive names no longer take over the panel.
+- **Tidier compact panel.** Network and Battery fit their tiles, and times read like 1:05.
+- **Scrolling screenshots of windows with a sidebar.** When Atrium can't tell which part of a window scrolls, a sidebar that stays put (as in System Settings) is left out, instead of repeating down the picture.
+- **Smaller fixes.** Search Screenshots keeps its buttons whole in a narrow window. Settings › Type shows the language model you're actually using. Websites under Type wrap neatly. Licences in About read more easily.
+
 ## 1.8.1 · 29 November 2026
 
 More reliable scrolling screenshots, and a new key for Writing Tools.
