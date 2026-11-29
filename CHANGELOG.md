@@ -2,14 +2,16 @@
 
 ## 1.8.3 · 29 November 2026
 
-A careful sweep through the whole app: fewer freezes, safer screenshot edits, and less work in the background.
+A full check of Atrium's code, so it is quicker and steadier.
 
-- **No more freezes when Type stops.** Switching Type off, changing its model or quitting Atrium no longer makes the Mac wait while the model finishes. Before, this could freeze for several seconds.
-- **Type is lighter while you type.** Spelling checks, history and iCloud sync no longer run on every key in a way that slows things down. A slow or stuck app can no longer hold up suggestions. Tab only accepts a suggestion you can actually see.
-- **Editor commands stay in their window.** With several editor windows open, ⌘S, ⌘C and Print now act only on the window in front. Before, ⌘S could save a different picture.
-- **Hidden text stays hidden.** A Hide box set to Text only now keeps the text hidden when you move, resize or crop it. Remove on a Hide box really removes what was under it. Atrium also asks before closing an editor with unsaved changes.
-- **Faster Search and recordings.** Search Screenshots does far less work as you type. Saving a recording no longer loads the whole video into memory. Tall scrolling screenshots need about half the memory.
-- **Steadier menu bar.** A network drive that stops answering can no longer freeze the panel's readings, and settings synced from another Mac through iCloud now take effect.
+- **No more freezes when you turn Type off.** Switching Type off, choosing another model or quitting no longer makes Atrium stop responding while the model unloads, even when Writing Tools is in the middle of writing.
+- **Snappier Type.** Spelling checks, your typing history and Atrium's own housekeeping no longer slow down each key you press. An app that stops responding can no longer hold up suggestions for seconds, and long messages in Slack, Chrome and other web apps need less work per key. Tab now only accepts a suggestion you can actually see.
+- **Safer hiding in the editor.** A Hide box set to Text only now keeps the text hidden when you move, resize or crop, and choosing Remove on a Hide box really removes what was under it.
+- **Each editor window on its own.** With two screenshots open, ⌘S, ⌘C and Print now act only on the window you're in. Atrium also asks before closing a picture with unsaved changes, and a save that failed no longer counts as saved.
+- **Faster screenshots and search.** Captures across several displays and the window picker are quicker, and one display that fails no longer stops the capture. Search Screenshots stays smooth while you type, and turning search off really deletes what it read. Very tall scrolling screenshots use about half the memory.
+- **Steadier recordings.** Saving a long recording no longer loads it all into memory, a recording stops cleanly if its window closes, and the before-and-after GIF is made without holding up the app.
+- **Menu bar readings keep going.** A network drive that stops answering can no longer freeze the numbers in the menu bar, and Atrium checks running apps and the battery with less work.
+- **Settings sync fixed.** Settings changed on another Mac now take effect, instead of being overwritten by this Mac's old values.
 
 ## 1.8.2 · 29 November 2026
 
