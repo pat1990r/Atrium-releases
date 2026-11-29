@@ -1,5 +1,17 @@
 # What's new in Atrium
 
+## 1.9 · 29 November 2026
+
+Scrolling screenshots no longer crash, nothing in screen recording is cut off, and Atrium's floating controls get the new macOS glass look.
+
+- **Scrolling screenshots no longer crash.** Taking a scrolling screenshot over one of Atrium's own windows, such as Settings, could make Atrium quit. That's fixed.
+- **Recording controls fit.** The record bar, the Trim window and the scrolling screenshot controls now size themselves to fit, so Discard, Copy, Save and the other buttons are never cut off, even at the Trim window's smallest size.
+- **Menu bar panel without scrolling.** When every section is turned on and the screen is small, the panel now spreads into two or three columns instead of making you scroll.
+- **New glass look.** The menu bar panel, record bar, screenshot thumbnail, toasts, countdown, dictation pill, text card, window picker badges and the Writing Tools panel now use macOS's Liquid Glass, which follows light and dark mode and what's behind it. The text you read in Writing Tools stays on a solid card. With Reduce Transparency on, they all switch to a solid background.
+- **Clearer window picker.** The window you're about to capture shows its app icon and title in a glass badge, and the chosen window's badge is solid in your accent colour.
+- **Keyboard and tooltips.** Esc closes the text card, the Trim window and the GIF maker, and Return saves the GIF. Icon-only buttons now say what they do when you point at them.
+- **Steadier under the hood.** A damaged language model file now shows an error instead of crashing Atrium, and other places where Atrium could crash on something unexpected have been made safe.
+
 ## 1.8.3 · 29 November 2026
 
 A full check of Atrium's code, so it is quicker and steadier.
