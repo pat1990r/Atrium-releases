@@ -1,5 +1,15 @@
 # What's new in Atrium
 
+## 1.8.2 · 29 November 2026
+
+A polish pass, so nothing is cut off anywhere.
+
+- **Editor options fit the window.** The row of options under the editor's toolbar no longer gets cut off at either end. When the window is narrower it uses shorter labels and small symbols, so every option stays in view. The saved styles menu now says what it holds, such as "3 Saved".
+- **Menu bar panel fits small screens.** With every section turned on, the panel now stops at the bottom of the screen and scrolls, instead of running off a 13-inch display. The screenshot buttons wrap onto two rows, and labels like Keep Awake and Network show in full. Long Wi-Fi and drive names take up less room, and the full name shows when you point at it.
+- **Scrolling screenshots of split windows.** When a window has a sidebar that stays put, such as System Settings, Atrium now captures only the part that scrolls. The sidebar no longer repeats down the picture.
+- **Tidier Settings.** Type's overview shows the language model you are actually using. Site names under Type › Apps and Websites no longer break in the middle, and About › Licences reads more neatly.
+- **Smaller fixes.** Search Screenshots keeps its buttons whole at its smallest size, and the ring around the chosen colour in the editor is no longer clipped.
+
 ## 1.8.1 · 29 November 2026
 
 More reliable scrolling screenshots, and a new key for Writing Tools.
