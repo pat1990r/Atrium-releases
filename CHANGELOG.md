@@ -1,5 +1,14 @@
 # What's new in Atrium
 
+## 2.2.1 · 30 November 2026
+
+Setting up Atrium on a new Mac is smoother, and Atrium tells you how your trial is going.
+
+- **One window at a time.** Pressing Allow for Accessibility or Screen Recording now shows only macOS's own prompt. Atrium opens System Settings only if you press Allow again later, so you no longer get two windows at once.
+- **The setup guide picks up where you left off.** After you turn on Screen Recording, macOS offers to quit and reopen Atrium. The guide now comes back on the same step instead of disappearing. If you chose Later, a Reopen Atrium button does it for you.
+- **Clearer order.** The permission to allow next has the blue button.
+- **Trial reminders.** The welcome page says the trial is free for 30 days, then £14.99 once. In the last week of the trial, the menu bar panel shows how many days are left, with a Buy button.
+
 ## 2.2 · 30 November 2026
 
 Atrium is now a one-time purchase, with a 30-day free trial.
