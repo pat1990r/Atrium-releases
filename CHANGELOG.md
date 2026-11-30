@@ -1,5 +1,14 @@
 # What's new in Atrium
 
+## 2.2 · 30 November 2026
+
+Atrium is now a one-time purchase, with a 30-day free trial.
+
+- **Try everything free for 30 days.** The trial starts the first time you open 2.2, including if you're updating from an earlier version. Settings › Licence shows how many days are left.
+- **Buy once, keep it.** One licence costs £14.99 from [Gumroad](https://patronus74.gumroad.com/l/atrium). There's no subscription, and one key works on up to 10 of your Macs.
+- **Enter your key in Settings › Licence.** Choose Enter Licence Key and paste the key from your receipt. Atrium checks it with Gumroad once, then works offline.
+- **After the trial.** Without a key, Type, dictation, screenshots and screen recording pause until you add one. The menu bar stats and Keep Awake stay free, and a recording that's already running can always be stopped.
+
 ## 2.1 · 30 November 2026
 
 The editor opens on your favourite tool, the menu bar panel fits properly, and Atrium is now English only.
