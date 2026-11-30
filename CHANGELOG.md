@@ -1,5 +1,18 @@
 # What's new in Atrium
 
+## 2.0 · 30 November 2026
+
+A new way to pick windows for recordings, a full colour wheel in the editor, and new ways to add speech bubbles, join pictures and add a header or footer.
+
+- **Pick a window to record like Mission Control.** When you record a window, Atrium now spreads your windows out so you can click the one you want, just like taking a window screenshot. Point at a window without spreading and it lifts slightly with a coloured border and a glass badge showing the app's icon, name and window title. The Screenshots setting "Spread windows out" now covers recordings too.
+- **Any colour you like.** The editor's colour button now opens your recent colours, a hex box (type a code such as #FF9500, and Atrium tells you if it isn't valid) and the macOS colour wheel.
+- **Line style has its own button.** Line thickness and solid, dashed or dotted lines now sit on their own button next to the colour, with a preview, instead of in the options row.
+- **Choose your tools.** Pick which tools sit on the editor's toolbar, up to seven, and drag them into the order you like. Open Customise Tools from the More Tools menu, or right-click any tool.
+- **Speech bubbles and labels.** The Text tool has a new Look: Plain, Label (text on a coloured plate) or Bubble, with a pointer you can drag to whoever is speaking. There's a ready-made "Yellow bubble" style to start with.
+- **Join pictures your way.** Stitch Another Picture… in the More menu adds a new capture, the picture on your clipboard or a file above, below, left or right of your screenshot, lined up at the start, centre or end, with a gap and fill colour you choose.
+- **Headers and footers.** Header and Footer… in the More menu adds a strip of text above or below your screenshot, with your own alignment, colour, size and an optional logo. You can keep it on for every new screenshot, and you can change or remove it at any time.
+- **Clearer glass.** The menu bar panel, the Writing Tools card and the small buttons over your pictures let more of the Liquid Glass show through. With Reduce Transparency on, they stay solid.
+
 ## 1.9 · 29 November 2026
 
 Scrolling screenshots no longer crash, nothing in screen recording is cut off, and Atrium's floating controls get the new macOS glass look.
