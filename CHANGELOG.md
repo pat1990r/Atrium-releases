@@ -1,5 +1,13 @@
 # What's new in Atrium
 
+## 2.0.1 · 30 November 2026
+
+Scrolling screenshots work again, and crash reports say much more about what went wrong.
+
+- **Scrolling screenshots no longer crash.** In 2.0, starting a scrolling screenshot could make Atrium quit. That's fixed.
+- **More helpful crash reports.** With Save crash reports on (Settings › General), Atrium now reads macOS's own crash log the next time it opens, so a report is ready straight away and shows exactly where the crash happened. It also lists Atrium's last few steps before the crash (such as "scrolling screenshot, step 3"), your display sizes, and whether Accessibility and Screen Recording are allowed. It never includes what you type, what's on screen or window titles, and turning the switch off deletes these steps.
+- **Copy Report.** A new button copies the whole report, for when GitHub's page shows a long one cut short.
+
 ## 2.0 · 30 November 2026
 
 A new way to pick windows for recordings, a full colour wheel in the editor, and new ways to add speech bubbles, join pictures and add a header or footer.
