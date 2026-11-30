@@ -1,5 +1,11 @@
 # What's new in Atrium
 
+## 2.2.2 · 30 November 2026
+
+A fix for Atrium not opening on some Macs.
+
+- **Atrium opens again on macOS betas.** On some macOS 27.2 betas, Atrium opened the first time, then wouldn't open again, even after a restart or reinstalling. It now opens every time.
+
 ## 2.2.1 · 30 November 2026
 
 Setting up Atrium on a new Mac is smoother, and Atrium tells you how your trial is going.
