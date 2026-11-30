@@ -100,14 +100,14 @@ These keys work everywhere. You can change any of them in Settings.
 | **Tab** / **⌥Tab** | Take the next word / the whole grey suggestion |
 | **⌃⌥⌘G** | Proofread the selected text |
 | **⌃⌥⌘E** | Writing Tools for the selected text |
-| **⌃⌥⌘T**, or hold **Right Option** | Dictate (turn it on first in Settings › Dictation) |
-| **⌃⌥⌘4** | Area screenshot |
-| **⌃⌥⌘3** | Full screen screenshot |
-| **⌃⌥⌘W** | Screenshot of any window |
-| **⌃⌥⌘S** | Scrolling screenshot |
+| **⌃⌥⌘T**, or hold **Right Option** | Dictate (turn it on in the setup guide or Settings › Dictation) |
+| **⌃⌥⌘1** | Full screen screenshot |
+| **⌃⌥⌘2** | Area screenshot |
+| **⌃⌥⌘3** | Screenshot of any window |
+| **⌃⌥⌘4** | Scrolling screenshot |
 | **⌃⌥⌘O** | Copy the text (or QR code) from part of the screen |
-| **⌃⌥⌘L** | Search your screenshots |
 | **⌃⌥⌘5** | Record the screen |
+| **⌃⌥⌘L** | Search your screenshots |
 
 Prefer the macOS keys? Settings › Screenshots › Shortcuts › **Use ⇧⌘3 and ⇧⌘4** puts screenshots on the keys you already know.
 
@@ -122,7 +122,7 @@ Atrium does its work on your Mac. Nothing you type and nothing you capture is se
 | **Typing history** | Kept on your Mac, encrypted, to make suggestions more personal. You can see it, delete it or turn it off in Settings › Type. |
 | **Dictation (optional)** | Off until you turn it on. Apple's speech engine turns your voice into text on your Mac. macOS downloads its speech model once per language, the first time you dictate. If you choose Whisper instead, its model downloads from Hugging Face only when you click Download. Audio is never saved or sent anywhere, and dictation stays out of password fields. |
 | **Screenshots and search** | Saved where you choose. Text search uses Apple's on-device Vision framework. |
-| **iCloud sync (optional)** | Settings can sync between your Macs through your own iCloud account. Typing-history sync is a separate switch, off by default, and is end-to-end encrypted. |
+| **iCloud sync (optional)** | Settings and shortcut keys can sync between your Macs through your own iCloud account. Which dictation engine you use stays on each Mac, since its model is downloaded there. Typing-history sync is a separate switch, off by default, and is end-to-end encrypted. |
 | **Crash reports (optional)** | Off until you turn them on in Settings › General. If Atrium crashes, the report stays on your Mac and Atrium shows it to you next time. Nothing is sent unless you choose **Open on GitHub…** and submit the issue yourself. A report never includes what you type, what's on screen or your Type history. |
 | **Network** | Atrium only goes online to download the model, to check for updates on this page, and for iCloud if you turn it on. There are no analytics and no accounts. |
 
