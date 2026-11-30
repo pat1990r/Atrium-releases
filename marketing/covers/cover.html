@@ -1,0 +1,64 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 720px; overflow: hidden; }
+  body {
+    font-family: "Inter Display", "Inter", sans-serif;
+    background: url(bg.jpg) center / cover;
+    position: relative; color: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(100deg, rgba(14,18,40,.62) 0%, rgba(14,18,40,.38) 42%, rgba(14,18,40,.05) 75%); }
+  .text { position: absolute; left: 72px; top: 0; bottom: 0; width: 470px; display: flex; flex-direction: column; justify-content: center; z-index: 2; }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 30px; }
+  .brand img { width: 64px; height: 64px; filter: drop-shadow(0 6px 14px rgba(0,0,0,.3)); }
+  .brand span { font-size: 30px; font-weight: 700; letter-spacing: -.4px; }
+  h1 { font-size: 52px; line-height: 1.06; font-weight: 700; letter-spacing: -1.4px; margin-bottom: 20px; text-wrap: balance; }
+  p { font-size: 21px; line-height: 1.42; font-weight: 400; color: rgba(255,255,255,.86); text-wrap: pretty; }
+  .meta { margin-top: 30px; display: flex; gap: 10px; }
+  .meta b { font-size: 15px; font-weight: 600; padding: 8px 14px; border-radius: 999px;
+    background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.28); backdrop-filter: blur(10px); }
+  .shot { position: absolute; z-index: 1; filter: drop-shadow(0 30px 50px rgba(10,15,40,.45)) drop-shadow(0 4px 10px rgba(10,15,40,.25)); }
+  .key { position: absolute; z-index: 3; font-size: 19px; font-weight: 700; padding: 10px 16px; border-radius: 12px;
+    background: rgba(255,255,255,.2); border: 1px solid rgba(255,255,255,.4); backdrop-filter: blur(14px);
+    box-shadow: 0 10px 30px rgba(10,15,40,.3); }
+  .key span { font-weight: 500; opacity: .85; margin-left: 4px; }
+  .round { border-radius: 14px; }
+</style></head>
+<body>
+<div class="text">
+  <div class="brand"><img src="../raw/icon.png" alt=""><span>Atrium</span></div>
+  <h1 id="h"></h1>
+  <p id="p"></p>
+  <div class="meta" id="meta"></div>
+</div>
+<div id="art"></div>
+<script>
+const v = new URLSearchParams(location.search).get('v') || 'hero';
+const S = {
+  hero: { h: 'Your Mac, one click away.', p: 'Predictive text, dictation, screenshots and screen recording, with live Mac stats. All in your menu bar.',
+    meta: ['Buy once', 'Nothing leaves your Mac'],
+    art: `<img class="shot" src="panel-solid.png" style="height:650px; right:220px; top:35px">` },
+  type: { h: 'Type less. Or just say it.', p: 'Predictive text finishes your sentences and dictation types what you say, in any app. It all runs on your Mac. Nothing is sent anywhere.',
+    meta: [], top: true,
+    art: `<img class="shot round" src="type-crop.png" style="width:1120px; left:80px; top:410px">
+          <div class="key" style="left:872px; top:620px">Tab <span>to accept</span></div>
+          <div class="key" style="left:80px; top:620px"><svg width="14" height="19" viewBox="0 0 14 19" style="vertical-align:-3px;margin-right:6px"><rect x="3.5" y="0.5" width="7" height="12" rx="3.5" fill="#fff"/><path d="M1 8.5a6 6 0 0 0 12 0M7 14.5v4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>Dictate <span>anywhere, on-device</span></div>` },
+  shots: { h: 'Capture it. Mark it up. Done.', p: 'Arrows, callouts, highlights, blur and pixelate, scrolling capture and stitching, in an editor that feels like Preview.',
+    meta: ['Markup', 'Scrolling capture'],
+    art: `<img class="shot round" src="editor-srgb.png" style="width:860px; right:-120px; top:150px">` },
+  record: { h: 'Record exactly the window you want.', p: 'Point at a window, see what will be captured, then trim and share. Microphone optional.',
+    meta: ['Window picker', 'Trim'],
+    art: `<img class="shot round" src="picker-zoom.png" style="width:780px; right:-60px; top:150px">` },
+};
+const s = S[v];
+if (s.top) { const t = document.querySelector('.text'); t.style.justifyContent = 'flex-start'; t.style.paddingTop = '64px'; t.style.width = '1000px';
+  document.querySelector('.brand').style.marginBottom = '24px'; document.querySelector('p').style.maxWidth = '900px'; }
+document.getElementById('h').textContent = s.h;
+document.getElementById('p').textContent = s.p;
+document.getElementById('meta').innerHTML = s.meta.map(m => `<b>${m}</b>`).join('');
+document.getElementById('art').innerHTML = s.art;
+</script>
+</body></html>

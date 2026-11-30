@@ -128,6 +128,10 @@ Atrium does its work on your Mac. Nothing you type and nothing you capture is se
 
 macOS asks for two permissions during setup: **Accessibility** (for Type) and **Screen Recording** (for screenshots, and for Type to read text in some apps). macOS asks for the microphone the first time you dictate or record with sound, and Atrium only listens while you're dictating or recording.
 
+## Price
+
+Try Atrium free for 30 days. After that, a licence is a one-time purchase of **£14.99** from [Gumroad](https://patronus74.gumroad.com/l/atrium). There's no subscription, and one key works on up to 10 of your Macs. Enter it in Settings › Licence. Without a key, the menu bar stats and Keep Awake stay free.
+
 ## Install
 
 1. Download **Atrium-x.y.z.dmg** from the [latest release](https://github.com/pat1990r/Atrium-releases/releases/latest) (under **Assets**).
