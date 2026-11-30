@@ -1,5 +1,18 @@
 # What's new in Atrium
 
+## 2.1 · 30 November 2026
+
+The editor opens on your favourite tool, the menu bar panel fits properly, and Atrium is now English only.
+
+- **The editor opens on your tool.** The screenshot editor now starts with the first tool in your toolbar, so if you put Rectangle first, it opens on Rectangle. It goes back to that tool after a crop too.
+- **Menu bar panel fits.** The panel is one clean rounded shape again, with no scroll bar, nothing cut off at the corners, and Settings… and Quit always in view. It grows to fit when the busiest-apps line appears.
+- **English only.** Dictation no longer has a language picker. Apple dictation listens in your Mac's English, and Whisper always listens in English. Text search in screenshots reads English too.
+- **Dictation full stops.** Dictating into the middle of a sentence no longer adds a full stop there. Atrium only adds one when the sentence ends.
+- **Hide boxes always hide.** A "Text only" Hide box that finds no text now pixelates the whole box, so nothing slips through.
+- **Writing Tools models have their own button.** In Settings › Type › Language Model, models you add for Writing Tools now go in their own place, apart from the suggestions models.
+- **Lighter on your Mac.** The busy-app check runs every 30 seconds, Settings checks permissions when you come back to it instead of every second, suggestions wait a moment longer after each key, and undo uses less memory on very long screenshots.
+- **Tidier settings.** iCloud sync only shows where iCloud is available, Keep Awake is called the same everywhere, and an unfinished selection-button option has been removed.
+
 ## 2.0.1 · 30 November 2026
 
 Scrolling screenshots work again, and crash reports say much more about what went wrong.
