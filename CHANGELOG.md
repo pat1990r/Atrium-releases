@@ -1,5 +1,15 @@
 # What's new in Atrium
 
+## 2.2.3 · 30 November 2026
+
+Dictation in the setup guide, a Share button in the editor, and your shortcut keys follow you to a new Mac.
+
+- **Share from the editor.** The screenshot editor has a Share button, like Preview, so you can send a screenshot with AirDrop, Messages, Mail and more.
+- **Dictation in the setup guide.** A new step lets you choose Apple's speech engine or Whisper, and download a Whisper model right there.
+- **Dictation always works.** If Whisper is chosen but its model isn't on this Mac yet, Atrium uses Apple's engine until it has downloaded, instead of not starting. Which engine you use is no longer synced between Macs, because the model lives on each one.
+- **Your shortcut keys come with you.** Screenshot keys you changed on another Mac now take effect on a new Mac through iCloud sync, instead of being replaced by the standard set.
+- **Simpler standard keys.** A fresh install now uses ⌃⌥⌘1 full screen, ⌃⌥⌘2 area, ⌃⌥⌘3 any window, ⌃⌥⌘4 scrolling and ⌃⌥⌘5 record. Keys you already chose stay as they are.
+
 ## 2.2.2 · 30 November 2026
 
 A fix for Atrium not opening on some Macs.
