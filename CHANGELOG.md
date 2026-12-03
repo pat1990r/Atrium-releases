@@ -1,5 +1,14 @@
 # What's new in Atrium
 
+## 2.2.4 · 3 December 2026
+
+Type fits better in Messages and Teams, and stays out of sign-in boxes.
+
+- **Lined up in Messages.** Suggestions now sit on the same line as your text, instead of a little below it.
+- **No more overlap in Teams.** When you type quickly in Teams, the suggestion no longer covers the last letters you typed.
+- **Type keeps working in Teams.** Suggestions now start in Teams straight away, and come back on their own if Teams stops answering, without running Check an App or switching apps.
+- **Quiet in sign-in boxes.** No suggestions in email, username or Apple ID boxes, in a box next to a password field, or where an app offers to fill in a saved login. Message boxes are not affected.
+
 ## 2.2.3 · 30 November 2026
 
 Dictation in the setup guide, a Share button in the editor, and your shortcut keys follow you to a new Mac.
