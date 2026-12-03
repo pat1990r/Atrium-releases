@@ -1,5 +1,12 @@
 # What's new in Atrium
 
+## 2.2.5 · 3 December 2026
+
+Type works in Microsoft 365 Copilot, and Atrium's on-device AI is up to date.
+
+- **Type in Copilot.** Suggestions now start in Microsoft 365 Copilot straight away, as they do in Teams, without running Check an App first. Other apps built the same way are recognised and woken up automatically.
+- **Up-to-date AI engines.** The engines that run Type's model (llama.cpp) and Whisper dictation (whisper.cpp) are updated, including security fixes. Suggestions and dictation work as before.
+
 ## 2.2.4 · 3 December 2026
 
 Type fits better in Messages and Teams, and stays out of sign-in boxes.
