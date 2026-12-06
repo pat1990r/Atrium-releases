@@ -1,5 +1,18 @@
 # What's new in Atrium
 
+## 2.3 · 6 December 2026
+
+Your own words and snippets, screenshots you can edit again, your own Writing Tools commands, and Atrium in the Shortcuts app.
+
+- **Your Words.** Add names, places and work terms in Settings › Type › Your Words. Type never marks them as typos, finishes them after the first three letters, and spells them the way you wrote them. Dictation uses the same list, and the words you added for dictation are already in it.
+- **Snippets.** Set up short codes in Settings › Type › Snippets. Type a code such as ;addr and its text shows after it in grey; press Tab to swap it in, or keep typing to leave the code. A snippet can run over several lines and fill in the date, time or day.
+- **Edit a screenshot again.** Recent Screenshots (⌃⌥⌘H) shows the last 20 screenshots you opened in the editor. Open one and every arrow, box and label is still there to move or change. You can turn this off or clear the list in Settings › Screenshots › Editor.
+- **Your own Writing Tools commands.** Add up to six in Settings › Type › Writing Tools Commands, such as "Turn this into a bullet list". They show in the Writing Tools menu under the built-in ones.
+- **Shortcuts and Siri.** Take a screenshot, start or stop a recording, open Recent Screenshots, keep the Mac awake, start dictation, or turn Type on or off from the Shortcuts app, Spotlight or Siri.
+- **Hide Personal Info finds more.** It now also covers passwords and API keys, IP addresses and faces.
+- **Type wakes up straight away.** In apps built on web technology, such as Slack, Discord, Notion and the Claude app, suggestions sometimes stopped until you switched to another app and back. Atrium now notices and starts them again by itself.
+- **Dictation crash fixed.** Atrium could quit if you cancelled dictation just as it started, or while your microphone changed. Dictation now also keeps listening when you switch microphones.
+
 ## 2.2.5 · 3 December 2026
 
 Type works in Microsoft 365 Copilot, and Atrium's on-device AI is up to date.
