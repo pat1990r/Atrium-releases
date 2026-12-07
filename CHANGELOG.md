@@ -1,5 +1,19 @@
 # What's new in Atrium
 
+## 2.5 · 7 December 2026
+
+A redesign throughout, so Atrium looks and feels like it came from Apple.
+
+- **A drop-down panel like Apple's menus.** The Full panel now reads like the Battery and Wi-Fi menus: one tidy row per reading with its number on the right, small section titles, and Settings and Quit as real menu items. Click a reading to see its graph and details.
+- **A Capture module in every panel style.** Area, Window, Screen and Record are big round buttons with names, with Scrolling and Text beside them. Everything else is in the More menu, grouped and with its keyboard shortcut. Choose which four come first in Settings › Drop-down Panel › Buttons.
+- **Settings like System Settings.** Search for any setting, find your licence and version in the Atrium card at the top, and use the new Drop-down Panel, Writing Tools and Recording pages. Each page starts with a picture of what it changes. Every menu bar and panel style shows as a picture on your own wallpaper colour. The settings most people change come first; the rest are under Advanced….
+- **A record bar like ⇧⌘5.** Pick Window, Area or Screen, choose a microphone, mouse clicks, Mac sound and a countdown under Options, then press the red Record button.
+- **A calmer screenshot editor.** The tool in hand is highlighted in blue, its options sit in a small floating bar at the bottom, and your picture floats on a soft shadow.
+- **Exact area screenshots.** A magnifier and the selection's size follow the pointer while you drag. Press Shift to hide or show the magnifier.
+- **Clearer windows to pick.** The window picker names both the app and the window.
+- **One clear button.** Replace in Writing Tools, Get Started, Activate and Save are now blue, so the next step is always obvious.
+- **Small fixes.** "1 word" instead of "1 words", the same battery wording everywhere, Type's grey text lines up exactly in TextEdit, and no stray "0, 0" in the corner when you start an area screenshot.
+
 ## 2.4 · 7 December 2026
 
 New ways for the menu bar and the drop-down panel to look, and a cleaner design throughout.
