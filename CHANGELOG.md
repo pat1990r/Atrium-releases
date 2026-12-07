@@ -1,5 +1,18 @@
 # What's new in Atrium
 
+## 2.5.1 · 7 December 2026
+
+Atrium on your desktop and in Control Center, your Bluetooth batteries, alerts, and seven new styles.
+
+- **A desktop widget.** Add Atrium's readings to your desktop or Notification Centre in small, medium or large. The large widget also shows your device batteries and buttons for a screenshot, a recording and Keep Awake. Click and hold the desktop, choose Edit Widgets, and look for Atrium.
+- **Atrium in Control Center.** Add Keep Awake, Screenshot Area, Screenshot Window, Record Screen, Dictate and Writing Tools to Control Center or the menu bar from Control Center › Edit Controls.
+- **Bluetooth batteries.** See the battery of your AirPods (each earbud and the case), Magic Keyboard, Mouse and Trackpad in the panel and the widget, or in the menu bar.
+- **Alerts.** Get a notification when something needs your attention, such as the processor staying above 90% for 5 minutes, the battery falling below 20%, or your AirPods running low. Choose your rules in Settings › Alerts.
+- **The apps using the most, for every reading.** Open the processor, memory, network, disk or battery in the panel to see which apps are using the most of it. Each reading also has more detail, such as a graph over 1 minute, 10 minutes or 1 hour, memory swap and pressure, and battery health and cycle count.
+- **A menu bar item for each reading.** Show each reading as its own item and ⌘-drag them wherever you like. Choose Standard, Compact or Tight spacing, and give each reading its own colour.
+- **Six new menu bar styles.** Capsules, Activity Rings, Signal Bars, Calm (shows nothing until something is busy), Filling Symbols and Live Activity (a small pill for a recording, dictation, Keep Awake or a busy app). Find them under More Styles in Settings › Menu Bar.
+- **A Menu List panel.** A drop-down panel laid out like the Wi-Fi and Bluetooth menus.
+
 ## 2.5 · 7 December 2026
 
 A redesign throughout, so Atrium looks and feels like it came from Apple.
