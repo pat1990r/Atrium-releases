@@ -1,5 +1,14 @@
 # What's new in Atrium
 
+## 2.4 · 7 December 2026
+
+New ways for the menu bar and the drop-down panel to look, and a cleaner design throughout.
+
+- **Four new menu bar styles.** Gauges, Level Bars, Value Over Label and Pairs join the existing styles. Pick one in Settings › Menu Bar.
+- **Orange when busy.** Any style can turn a reading orange when it gets busy. Turn it on and choose the level in Settings › Menu Bar.
+- **Two new panel styles.** Control Center puts your Mac's readings in rings with round toggles below. Widgets shows them as gauges on cards. Click a reading in either one and it opens up in place with more detail, such as the apps using the most and the load on each core. Choose a style in Settings › General › Panel Style.
+- **Cleaner design.** Even spacing, tiles that stand out from the glass, the same edge for every section title, clearer small text over any wallpaper, network speeds you can read at a glance, and smoother rings and gauges.
+
 ## 2.3 · 6 December 2026
 
 Your own words and snippets, screenshots you can edit again, your own Writing Tools commands, and Atrium in the Shortcuts app.
