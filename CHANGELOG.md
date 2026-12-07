@@ -1,5 +1,11 @@
 # What's new in Atrium
 
+## 2.5.2 · 7 December 2026
+
+Mark up screenshots on your iPad with Apple Pencil.
+
+- **Annotate on iPad.** In the screenshot editor, click the iPad button next to Share, or press ⇧⌘A. Apple's Markup opens. Click Annotate on iOS Device and pick your iPad or iPhone, draw with Apple Pencil, then tap Done. The marked-up picture comes straight back to the editor, and ⌘Z undoes it.
+
 ## 2.5.1 · 7 December 2026
 
 Atrium on your desktop and in Control Center, your Bluetooth batteries, alerts, and seven new styles.
