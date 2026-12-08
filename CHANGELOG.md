@@ -1,5 +1,11 @@
 # What's new in Atrium
 
+## 2.5.3 · 8 December 2026
+
+A fix for Type in Microsoft Teams.
+
+- **Suggestions in the right place after a picture.** After you pasted a screenshot into a Teams message, the grey suggestion could appear a couple of letters too early, over the word you were typing. It now sits right after your text again, including on new lines.
+
 ## 2.5.2 · 7 December 2026
 
 Mark up screenshots on your iPad with Apple Pencil.
