@@ -20,11 +20,11 @@
 
 Atrium is a small, native menu bar app for macOS. It brings together three things you use all day:
 
-- **Type**: grey suggestions as you type, in any app, from a language model that runs on your Mac, plus dictation when you'd rather speak.
-- **Screenshots**: area, window, screen and scrolling captures, a clean editor, text search and screen recording.
-- **Stats**: CPU, memory, disk and battery in the menu bar, a warning when an app hogs your Mac, and a switch to keep your Mac awake.
+- **Type**: grey suggestions as you type, in any app, from a language model that runs on your Mac, plus your own words, snippets, Writing Tools and dictation.
+- **Screenshots**: area, window, screen and scrolling captures, an editor you can reopen later, markup on your iPad, text search and screen recording.
+- **Stats**: CPU, memory, disk, network and batteries (your AirPods too) in the menu bar, on your desktop and in Control Center, with alerts and a switch to keep your Mac awake.
 
-It looks and behaves like part of macOS: system styles, no Dock icon, nothing in the way until you need it.
+It looks and behaves like part of macOS: a drop-down panel like Apple's own menus, Settings laid out like System Settings, no Dock icon, and nothing in the way until you need it.
 
 ---
 
@@ -38,8 +38,11 @@ It looks and behaves like part of macOS: system styles, no Dock icon, nothing in
 - **Proofread.** Select text and press **⌃⌥⌘G**. Corrections appear in place, the old words struck through and the new ones underlined.
 - **Dictation.** Turn it on in Settings › Dictation. Click in any text box, press **⌃⌥⌘T** (or hold **Right Option**) and speak. Your words go in when you finish, and **Esc** cancels. Speech is turned into text on your Mac by Apple's speech engine, or by Whisper if you download one of its models in Settings › Dictation › Speech Engine. Um, er and repeated words are tidied away, with **Use What I Said** to put back exactly what you said.
 - **Writing Tools.** Select text and press **⌃⌥⌘E** to rewrite it as Professional, Friendly, Formal or Concise, or to restructure, pull out key points, summarise or compose from a request. **Replace** puts the result in place of your selection.
+- **Your own Writing Tools commands.** Add up to six in Settings › Writing Tools › Writing Tools Commands, such as "Turn this into a bullet list". They show under the built-in ones.
+- **Your Words.** Add names, places and work terms in Settings › Type › Your Words. Type never marks them as typos, finishes them after the first three letters and spells them the way you wrote them. Dictation uses the same list.
+- **Snippets.** Set up short codes in Settings › Type › Snippets. Type a code such as `;addr` and its text shows after it in grey; press **Tab** to swap it in. A snippet can run over several lines and fill in the date, time or day.
 - **Per-app tone.** Give each app or website its own tone (Casual, Neutral, Formal or your own words), so suggestions in Slack sound different from suggestions in Outlook.
-- **Your rules.** Turn Type off for any app or website, add your own instructions, and see how many words Atrium has completed for you. Type waits until you start typing on a new line before it suggests anything.
+- **Your rules.** Turn Type off for any app or website, add your own instructions, and see how many words Atrium has completed for you. Type waits until you start typing on a new line before it suggests anything. It works in Microsoft Teams, Copilot, Messages and apps built on web technology such as Slack, Discord and Notion, and wakes itself up if one of them goes quiet.
 
 <p align="center">
   <img src="docs/images/writing-tools.png" width="720" alt="The Writing Tools panel under a selected paragraph">
@@ -52,15 +55,22 @@ It looks and behaves like part of macOS: system styles, no Dock icon, nothing in
 </p>
 
 - **Every kind of capture.** Area, window, full screen, repeat last area, delayed, and **scrolling capture** that scrolls a page one step at a time and stitches it into one tall image. It stops at the bottom by itself, and Esc keeps what it has so far.
-- **A clean editor.** Tools sit in the title bar like Preview's Markup: arrows, boxes, ovals, lines, text, highlighter, pen, numbered counters, crop and hide. Everything is undoable.
+- **Exact area screenshots.** A magnifier and the selection's size follow the pointer while you drag. Press **Shift** to hide or show the magnifier. The window picker names both the app and the window.
+- **A calm editor.** Tools sit in the title bar like Preview's Markup: arrows, boxes, ovals, lines, text, speech bubbles, highlighter, pen, numbered counters, crop and hide. The tool in hand is highlighted in blue and its options sit in a small floating bar at the bottom. Everything is undoable.
+- **Annotate on iPad.** Click the iPad button next to Share, or press **⇧⌘A**. Apple's Markup opens: click **Annotate on iOS Device**, pick your iPad or iPhone, draw with Apple Pencil and tap Done. The picture comes straight back to the editor, and ⌘Z undoes it. Both devices need the same Apple Account, with Wi-Fi, Bluetooth and Handoff on.
+- **Edit a screenshot again.** **Recent Screenshots** (**⌃⌥⌘H**) keeps the last 20 screenshots you opened in the editor. Open one and every arrow, box and label is still there to move or change.
 - **Saved styles.** Keep your favourite arrow or box look as a style and pick it with one key (1 to 9).
-- **Hide Personal Info.** One click covers email addresses, phone numbers, card numbers and street addresses with pixelate or black bars. Untick any you want to keep.
+- **Hide Personal Info.** One click covers email addresses, phone numbers, card numbers, street addresses, passwords and API keys, IP addresses and faces with pixelate or black bars. Untick any you want to keep.
 - **Search your screenshots.** Press **⌃⌥⌘L** and type any word that appears *in* a screenshot. Atrium reads the text of your captures on your Mac.
-- **Screen recording.** Press **⌃⌥⌘5** to record a window, an area or the whole screen, with clicks shown and optional microphone. Trim it, then save as **MP4** or **GIF** with the file size shown before you save.
+- **Screen recording.** Press **⌃⌥⌘5** for a record bar like the one in macOS: pick Window, Area or Screen, choose a microphone, mouse clicks, Mac sound and a countdown under Options, then press the red Record button. Trim it, then save as **MP4** or **GIF** with the file size shown before you save.
 - **Handy extras.** Copy text from anything on screen (OCR), read QR codes, pin a capture on top of other windows, measure with the ruler and pick colours.
 
 <p align="center">
-  <img src="docs/images/recording-bar.png" width="640" alt="The screen recording bar: Window, Area or Screen, Show clicks, Microphone and Record">
+  <img src="docs/images/loupe.png" width="640" alt="Selecting an area, with the magnifier and the selection's size beside the pointer">
+</p>
+
+<p align="center">
+  <img src="docs/images/recording-bar.png" width="640" alt="The screen recording bar: Window, Area or Screen, Options and Record">
 </p>
 
 ## Menu bar stats
@@ -69,12 +79,16 @@ It looks and behaves like part of macOS: system styles, no Dock icon, nothing in
   <img src="docs/images/menubar-item.png" height="54" alt="Atrium's readings in the menu bar">
 </p>
 
-- **Pick what shows.** CPU, memory, disk, battery and network speed, in the order you like, as a symbol and value, the value alone or a small graph. Settings has a live preview.
-- **One click for more.** The panel shows each reading with two minutes of history, per-core load, battery health, cycles and temperature, and any plugged-in drives with an Eject button. Click CPU or Memory to open Activity Monitor on that tab, or Disk to open Storage in System Settings.
+- **Pick what shows, and how.** CPU, memory, disk, battery and network speed, in the order you like, in 17 styles: symbol and value, gauges, rings, level bars, a graph, value over label, pairs, capsules, Calm (shows nothing until something is busy), a Live Activity pill and more. Any reading can turn orange when it gets busy, and Settings shows each style as a picture on your own wallpaper colour.
+- **One item, or one for each reading.** Show each reading as its own menu bar item and ⌘-drag them wherever you like, with Standard, Compact or Tight spacing and a colour for each reading.
+- **A panel like Apple's menus.** Click the menu bar item for a drop-down panel in one of five styles: Full, Compact, Control Center, Widgets, or Menu List (like the Wi-Fi and Bluetooth menus). Its Capture module puts Area, Window, Screen and Record one click away.
+- **The detail behind each number.** Open a reading to see a graph over 1 minute, 10 minutes or 1 hour, the apps using the most of it, per-core load, memory pressure and swap, battery health and cycles, and plugged-in drives with an Eject button.
+- **Bluetooth batteries.** See your AirPods (each earbud and the case), Magic Keyboard, Mouse and Trackpad in the panel, the widget or the menu bar.
+- **A desktop widget and Control Center.** Add Atrium's readings to your desktop or Notification Centre in three sizes; the large one also has your device batteries and buttons for a screenshot, a recording and Keep Awake. Put Keep Awake, Screenshot Area, Screenshot Window, Record Screen, Dictate and Writing Tools in Control Center or the menu bar from Control Center › Edit Controls.
+- **Alerts.** Get a notification when something needs you, such as the processor staying above 90% for 5 minutes, the battery falling below 20% or your AirPods running low. Choose your rules in Settings › Alerts.
 - **App-hog warning.** When an app uses lots of CPU for minutes on end, or too much memory while memory is tight, Atrium shows an orange dot and offers to quit it.
 - **Keep Awake.** One switch in the panel stops your Mac and display from sleeping for 15 minutes, an hour, two hours, until morning or until you turn it off, with a cup in the menu bar showing the time left. Settings › Keep Awake can also keep it on while Atrium records or while chosen apps are open, and it stops by itself when the battery runs low.
-- **Full or compact.** Settings › General › Panel size › Compact gives a smaller panel in the style of Control Center, with ring gauges and round buttons for Type, Keep Awake and Dictate.
-- **Your buttons, your order.** Drag the screenshot buttons in Settings › Menu Bar › Screenshot Buttons into the order you like, or hide the ones you don't use.
+- **Your buttons, your order.** Choose which capture buttons come first in Settings › Drop-down Panel › Buttons. Everything else is in the panel's More menu, with its keyboard shortcut.
 
 <table>
   <tr>
@@ -83,7 +97,7 @@ It looks and behaves like part of macOS: system styles, no Dock icon, nothing in
   </tr>
   <tr>
     <td align="center"><sub>Pick your readings, with a live preview</sub></td>
-    <td align="center"><sub>Type settings: rules, keys, history and the model</sub></td>
+    <td align="center"><sub>Type settings: rules, your words, snippets, history and the model</sub></td>
   </tr>
 </table>
 
@@ -91,7 +105,9 @@ It looks and behaves like part of macOS: system styles, no Dock icon, nothing in
 
 ## Getting started
 
-After you install Atrium, a short guide asks for two permissions, downloads the language model and shows you a first suggestion. Then look for Atrium's icon at the top right of your screen: click it for the panel, or right-click it for Settings and Quit.
+After you install Atrium, a short guide asks for two permissions, downloads the language model, offers to set up dictation and shows you a first suggestion. Then look for Atrium's icon at the top right of your screen: click it for the panel, or right-click it for Settings and Quit.
+
+Settings is laid out like System Settings. Type in the search field at the top of the sidebar to find any setting, and each page opens with a picture of what it changes. Your licence and version are in the Atrium card at the top. To add the widget, click and hold the desktop, choose **Edit Widgets** and look for Atrium; Settings › General › Widgets & Control Center shows how.
 
 These keys work everywhere. You can change any of them in Settings.
 
@@ -108,8 +124,12 @@ These keys work everywhere. You can change any of them in Settings.
 | **⌃⌥⌘O** | Copy the text (or QR code) from part of the screen |
 | **⌃⌥⌘5** | Record the screen |
 | **⌃⌥⌘L** | Search your screenshots |
+| **⌃⌥⌘H** | Recent Screenshots, to edit one again |
+| **⇧⌘A** | In the editor: Annotate on iPad |
 
 Prefer the macOS keys? Settings › Screenshots › Shortcuts › **Use ⇧⌘3 and ⇧⌘4** puts screenshots on the keys you already know.
+
+**Shortcuts and Siri.** Atrium adds actions to the Shortcuts app: take a screenshot (area, window, full screen, scrolling, text or delayed), start or stop a recording, open Recent Screenshots, keep your Mac awake, start dictation, or turn Type on or off. The main ones also run by name from Spotlight or Siri.
 
 ## How it works, and your privacy
 
@@ -121,7 +141,7 @@ Atrium does its work on your Mac. Nothing you type and nothing you capture is se
 | **Reading what you type** | Atrium uses macOS Accessibility to see the text around the cursor, so it can suggest the next words. Atrium stays out of password fields. |
 | **Typing history** | Kept on your Mac, encrypted, to make suggestions more personal. You can see it, delete it or turn it off in Settings › Type. |
 | **Dictation (optional)** | Off until you turn it on. Apple's speech engine turns your voice into text on your Mac. macOS downloads its speech model once per language, the first time you dictate. If you choose Whisper instead, its model downloads from Hugging Face only when you click Download. Audio is never saved or sent anywhere, and dictation stays out of password fields. |
-| **Screenshots and search** | Saved where you choose. Text search uses Apple's on-device Vision framework. |
+| **Screenshots and search** | Saved where you choose. Text search and Hide Personal Info use Apple's on-device Vision framework. Recent Screenshots keeps its copies on your Mac, and you can turn it off or clear it in Settings › Screenshots › Editor. Annotate on iPad goes straight to your own iPad through Apple's Continuity. |
 | **iCloud sync (optional)** | Settings and shortcut keys can sync between your Macs through your own iCloud account. Which dictation engine you use stays on each Mac, since its model is downloaded there. Typing-history sync is a separate switch, off by default, and is end-to-end encrypted. |
 | **Crash reports (optional)** | Off until you turn them on in Settings › General. If Atrium crashes, the report stays on your Mac and Atrium shows it to you next time. Nothing is sent unless you choose **Open on GitHub…** and submit the issue yourself. A report never includes what you type, what's on screen or your Type history. |
 | **Network** | Atrium only goes online to download the model, to check for updates on this page, and for iCloud if you turn it on. There are no analytics and no accounts. |
@@ -130,7 +150,7 @@ macOS asks for two permissions during setup: **Accessibility** (for Type) and **
 
 ## Price
 
-Try Atrium free for 30 days. After that, a licence is a one-time purchase of **£14.99** from [Gumroad](https://patronus74.gumroad.com/l/atrium). There's no subscription, and one key works on up to 10 of your Macs. Enter it in Settings › Licence. Without a key, the menu bar stats and Keep Awake stay free.
+Try Atrium free for 30 days. After that, a licence is a one-time purchase of **£14.99** from [Gumroad](https://patronus74.gumroad.com/l/atrium). There's no subscription, and one key works on up to 10 of your Macs. Enter it in Settings › Atrium. Without a key, the menu bar stats and Keep Awake stay free.
 
 ## Install
 
@@ -142,7 +162,7 @@ Atrium is signed with an Apple Developer ID and notarised by Apple, so it opens 
 
 ## Update
 
-Atrium updates itself. It checks this page once a day and offers new versions as they come out. To check now, open **Settings › About › Check for Updates**.
+Atrium updates itself. It checks this page once a day and offers new versions as they come out. To check now, open **Settings › Atrium › Check for Updates**.
 
 ## System requirements
 
@@ -156,6 +176,6 @@ See the [release notes](https://github.com/pat1990r/Atrium-releases/releases) fo
 
 ## Feedback
 
-Found a problem or have an idea? [Open an issue](https://github.com/pat1990r/Atrium-releases/issues), or use **Report a Problem** in Settings › About. If you turn on crash reports, Atrium also offers to fill in the issue for you after a crash.
+Found a problem or have an idea? [Open an issue](https://github.com/pat1990r/Atrium-releases/issues), or use **Report a Problem** in Settings › Atrium. If you turn on crash reports, Atrium also offers to fill in the issue for you after a crash.
 
-<sub>Atrium uses llama.cpp (MIT), MiniCPM5, Qwen 3.5 and Gemma (Apache 2.0), whisper.cpp (MIT), Whisper (MIT) and Sparkle (MIT). Full licences are in Settings › About.</sub>
+<sub>Atrium uses llama.cpp (MIT), MiniCPM5, Qwen 3.5 and Gemma (Apache 2.0), whisper.cpp (MIT), Whisper (MIT) and Sparkle (MIT). Full licences are in Settings › Atrium › Acknowledgements.</sub>

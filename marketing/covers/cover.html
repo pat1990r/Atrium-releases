@@ -38,20 +38,24 @@
 <script>
 const v = new URLSearchParams(location.search).get('v') || 'hero';
 const S = {
-  hero: { h: 'Your Mac, one click away.', p: 'Predictive text, dictation, screenshots and screen recording, with live Mac stats. All in your menu bar.',
+  hero: { h: 'Your Mac, one click away.', p: 'Predictive text, dictation, screenshots and screen recording, with live Mac stats. In your menu bar, on your desktop and in Control Center.',
     meta: ['Buy once', 'Nothing leaves your Mac'],
-    art: `<img class="shot" src="panel-solid.png" style="height:650px; right:220px; top:35px">` },
-  type: { h: 'Type less. Or just say it.', p: 'Predictive text finishes your sentences and dictation types what you say, in any app. It all runs on your Mac. Nothing is sent anywhere.',
+    art: `<img class="shot" src="panel-solid.png" style="height:640px; right:200px; top:40px">` },
+  type: { h: 'Type less. Or just say it.', p: 'Predictive text finishes your sentences, snippets fill in what you type often, and dictation types what you say, in any app. It all runs on your Mac.',
     meta: [], top: true,
-    art: `<img class="shot round" src="type-crop.png" style="width:1120px; left:80px; top:410px">
+    art: `<img class="shot round" src="type-crop.png" style="width:1120px; left:80px; top:395px">
           <div class="key" style="left:872px; top:620px">Tab <span>to accept</span></div>
           <div class="key" style="left:80px; top:620px"><svg width="14" height="19" viewBox="0 0 14 19" style="vertical-align:-3px;margin-right:6px"><rect x="3.5" y="0.5" width="7" height="12" rx="3.5" fill="#fff"/><path d="M1 8.5a6 6 0 0 0 12 0M7 14.5v4" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>Dictate <span>anywhere, on-device</span></div>` },
-  shots: { h: 'Capture it. Mark it up. Done.', p: 'Arrows, callouts, highlights, blur and pixelate, scrolling capture and stitching, in an editor that feels like Preview.',
-    meta: ['Markup', 'Scrolling capture'],
-    art: `<img class="shot round" src="editor-srgb.png" style="width:860px; right:-120px; top:150px">` },
-  record: { h: 'Record exactly the window you want.', p: 'Point at a window, see what will be captured, then trim and share. Microphone optional.',
-    meta: ['Window picker', 'Trim'],
-    art: `<img class="shot round" src="picker-zoom.png" style="width:780px; right:-60px; top:150px">` },
+  shots: { h: 'Capture it. Mark it up. Done.', p: 'Arrows, callouts, blur and one-click Hide Personal Info, in an editor that feels like Preview. Draw with Apple Pencil on your iPad, and reopen any screenshot later.',
+    meta: ['Markup', 'Annotate on iPad'],
+    art: `<img class="shot round" src="editor-srgb.png" style="height:520px; right:30px; top:100px">` },
+  record: { h: 'Record exactly the window you want.', p: 'Point at a window and see its app and name, then record with a bar like macOS\'s own. Trim it and save as MP4 or GIF.',
+    meta: ['Window picker', 'MP4 or GIF'],
+    art: `<img class="shot round" src="picker-zoom.png" style="width:700px; right:40px; top:150px">` },
+  stats: { h: 'Your Mac at a glance.', p: '17 menu bar styles, a desktop widget, Control Center controls, your AirPods\' batteries and alerts when your Mac needs you.',
+    meta: ['Widget', 'Control Center', 'Alerts'],
+    art: `<img class="shot" src="controlcenter-panel.png" style="height:600px; right:150px; top:90px">
+          <img class="shot round" src="menubar-item.png" style="height:46px; right:150px; top:24px">` },
 };
 const s = S[v];
 if (s.top) { const t = document.querySelector('.text'); t.style.justifyContent = 'flex-start'; t.style.paddingTop = '64px'; t.style.width = '1000px';
