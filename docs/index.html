@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atrium for Mac</title>
-<meta name="description" content="Predictive text, dictation, screenshots and screen recording, with live Mac stats. All in your menu bar. Nothing leaves your Mac.">
+<meta name="description" content="Predictive text, dictation, screenshots, screen recording and live Mac stats, in your menu bar, on your desktop and in Control Center. Nothing leaves your Mac.">
 <meta property="og:title" content="Atrium for Mac">
 <meta property="og:description" content="Predictive text, dictation, screenshots and screen recording, with live Mac stats. All in your menu bar.">
 <meta property="og:image" content="https://pat1990r.github.io/Atrium-releases/site/cover-1-hero.jpg">
@@ -88,6 +88,18 @@
   .shot { margin: 0; }
   .shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 20px; box-shadow: var(--shadow); background: var(--surface); }
 
+  /* Features */
+  .features-head { text-align: center; padding-top: 72px; }
+  .features-head p { color: var(--secondary); font-size: 19px; margin: 0 auto; max-width: 40ch; }
+  .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; padding-top: 40px; }
+  .feature { background: var(--surface); border-radius: 18px; padding: 28px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+  .feature h3 { font-size: 21px; line-height: 1.2; font-weight: 600; letter-spacing: -0.015em; margin: 0 0 12px; }
+  .feature ul { margin: 0; padding: 0; list-style: none; color: var(--secondary); font-size: 16px; }
+  .feature li { padding: 6px 0; border-top: 1px solid var(--separator); }
+  .feature li:first-child { border-top: 0; padding-top: 0; }
+  .feature li strong { color: var(--text); font-weight: 600; }
+  kbd { font-family: inherit; font-size: 0.92em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
   /* Privacy */
   .privacy { text-align: center; padding-top: 72px; padding-bottom: 40px; }
   .privacy .glyph { width: 44px; height: 44px; margin: 0 auto 16px; color: var(--accent); }
@@ -118,7 +130,8 @@
     .actions .btn { flex: 1 1 100%; justify-content: center; }
     .gallery { gap: 20px; }
     .shot img { border-radius: 12px; }
-    .facts { grid-template-columns: 1fr; gap: 12px; }
+    .facts, .features { grid-template-columns: 1fr; gap: 12px; }
+    .feature { padding: 22px 20px; }
     .cta { padding-top: 40px; padding-bottom: 56px; }
   }
   @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
@@ -148,10 +161,56 @@
     <figure class="shot"><img src="site/cover-4-record.jpg" width="1600" height="900" alt="Picking a window to record, with its app icon and title shown" loading="lazy"></figure>
   </section>
 
+
+  <section class="features-head wrap">
+    <h2>Everything in one menu bar item.</h2>
+    <p>Atrium looks and works like part of macOS, from a drop-down panel like Apple's own menus to Settings laid out like System Settings.</p>
+  </section>
+
+  <section class="features wrap" aria-label="Features">
+    <div class="feature">
+      <h3>Type</h3>
+      <ul>
+        <li><strong>Grey suggestions in any app.</strong> Press Tab to take the next word, or <kbd>⌥Tab</kbd> for all of it. Works in Mail, Notes, Slack, Teams, Word and your browser.</li>
+        <li><strong>Your Words and Snippets.</strong> Names and work terms spelt your way, and short codes like ;addr that expand when you press Tab.</li>
+        <li><strong>Writing Tools and Proofread.</strong> Rewrite, summarise or fix selected text, with up to six commands of your own.</li>
+        <li><strong>Dictation.</strong> Speak in any text box, turned into text on your Mac by Apple's engine or Whisper.</li>
+      </ul>
+    </div>
+    <div class="feature">
+      <h3>Screenshots and recording</h3>
+      <ul>
+        <li><strong>Every kind of capture.</strong> Area with a magnifier, window, screen and scrolling, plus text and QR reading.</li>
+        <li><strong>A calm editor.</strong> Arrows, boxes, speech bubbles, counters, blur and one-click Hide Personal Info.</li>
+        <li><strong>Annotate on iPad.</strong> Press <kbd>⇧⌘A</kbd> to draw on a screenshot with Apple Pencil, then it comes straight back.</li>
+        <li><strong>Edit again later.</strong> Recent Screenshots keeps your last 20, every arrow and label still movable.</li>
+        <li><strong>Screen recording.</strong> A record bar like macOS's own, saved as MP4 or GIF.</li>
+      </ul>
+    </div>
+    <div class="feature">
+      <h3>Your Mac at a glance</h3>
+      <ul>
+        <li><strong>17 menu bar styles.</strong> CPU, memory, disk, battery and network as gauges, rings, bars, numbers or a Live Activity pill.</li>
+        <li><strong>The detail behind each number.</strong> Graphs, the apps using the most, and an offer to quit an app that slows your Mac.</li>
+        <li><strong>Bluetooth batteries.</strong> AirPods, Magic Keyboard, Mouse and Trackpad.</li>
+        <li><strong>Alerts.</strong> A notification when the processor stays busy, the battery runs low or your AirPods need charging.</li>
+      </ul>
+    </div>
+    <div class="feature">
+      <h3>Everywhere on your Mac</h3>
+      <ul>
+        <li><strong>A desktop widget.</strong> Your readings and batteries in three sizes, with buttons for a screenshot, a recording and Keep Awake.</li>
+        <li><strong>Control Center.</strong> Add Keep Awake, screenshots, recording, dictation and Writing Tools as controls.</li>
+        <li><strong>Shortcuts and Siri.</strong> Take screenshots, record, dictate or keep your Mac awake from the Shortcuts app, Spotlight or Siri.</li>
+        <li><strong>Keep Awake.</strong> One switch keeps your Mac from sleeping for as long as you need.</li>
+      </ul>
+    </div>
+  </section>
+
   <section class="privacy wrap">
     <svg class="glyph" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="19" width="26" height="19" rx="4"/><path d="M15 19v-5a7 7 0 0 1 14 0v5"/><path d="M22 27v4"/></svg>
     <h2>Nothing leaves your Mac.</h2>
-    <p>Suggestions, dictation and text search all run on your Mac. Your words, screenshots and recordings stay with you.</p>
+    <p>Suggestions, dictation, text search and Hide Personal Info all run on your Mac. Your words, screenshots and recordings stay with you.</p>
   </section>
 
   <section class="facts wrap" aria-label="Price and requirements">
