@@ -66,7 +66,11 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 - **Handy extras.** Copy text from anything on screen (OCR), read QR codes, pin a capture on top of other windows, measure with the ruler and pick colours.
 
 <p align="center">
-  <img src="docs/images/recording-bar.png" width="640" alt="The screen recording bar: Window, Area or Screen, Show clicks, Microphone and Record">
+  <img src="docs/images/loupe.png" width="640" alt="Selecting an area, with the magnifier and the selection's size beside the pointer">
+</p>
+
+<p align="center">
+  <img src="docs/images/recording-bar.png" width="640" alt="The screen recording bar: Window, Area or Screen, Options and Record">
 </p>
 
 ## Menu bar stats
