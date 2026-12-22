@@ -1,24 +1,24 @@
 <p align="center">
-  <img src="docs/images/icon.png" width="128" height="128" alt="Atrium icon">
+  <img src="docs/images/icon.png" width="128" height="128" alt="Tabsworth icon">
 </p>
 
-<h1 align="center">Atrium</h1>
+<h1 align="center">Tabsworth</h1>
 
 <p align="center">
-  <strong>Type faster, capture anything, keep an eye on your Mac. All from one menu bar item.</strong>
+  <strong>Start a sentence and your Mac will finish it. Text suggestions, screenshots and Mac stats in one menu bar app.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/pat1990r/Atrium-releases/releases/latest"><img src="https://img.shields.io/github/v/release/pat1990r/Atrium-releases?label=download&style=for-the-badge&color=4a86f0" alt="Download the latest version"></a>
+  <a href="https://github.com/pat1990r/Atrium-releases/releases/latest"><img src="https://img.shields.io/github/v/release/pat1990r/Atrium-releases?label=download&style=for-the-badge&color=4353db" alt="Download the latest version"></a>
   &nbsp;
-  <img src="https://img.shields.io/badge/macOS-26%20Tahoe%20or%20later-2f43c8?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 26 or later">
+  <img src="https://img.shields.io/badge/macOS-26%20Tahoe%20or%20later-17171a?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 26 or later">
 </p>
 
 <p align="center">
-  <img src="docs/images/panel.png" width="320" alt="Atrium's menu bar panel with CPU, memory, disk and battery readings and capture buttons">
+  <img src="docs/images/panel.png" width="320" alt="Tabsworth's menu bar panel with readings for each part of the Mac, device batteries and capture buttons">
 </p>
 
-Atrium is a small, native menu bar app for macOS. It brings together three things you use all day:
+Tabsworth is a small, native menu bar app for macOS. It used to be called Atrium, and your settings, licence and screenshots carry over. It brings together three things you use all day:
 
 - **Type**: grey suggestions as you type, in any app, from a language model that runs on your Mac, plus your own words, snippets, Writing Tools and dictation.
 - **Screenshots**: area, window, screen and scrolling captures, an editor you can reopen later, markup on your iPad, text search and screen recording.
@@ -34,24 +34,25 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
   <img src="docs/images/type-suggestion.png" width="720" alt="A grey inline suggestion after the last typed word in TextEdit">
 </p>
 
-- **Inline suggestions.** Grey words appear right after the last word you typed, in Mail, Notes, Slack, Word, your browser and nearly everywhere else. Press **Tab** to take the next word, or **⌥Tab** to take the whole suggestion. If Atrium can't tell exactly where your text ends, it shows nothing rather than something in the wrong place.
+- **Inline suggestions.** Grey words appear right after the last word you typed, in Mail, Notes, Slack, Word, your browser and nearly everywhere else. Press **Tab** to take the next word, or **⌥Tab** to take the whole suggestion. If Tabsworth can't tell exactly where your text ends, it shows nothing rather than something in the wrong place.
 - **Proofread.** Select text and press **⌃⌥⌘G**. Corrections appear in place, the old words struck through and the new ones underlined.
 - **Dictation.** Turn it on in Settings › Dictation. Click in any text box, press **⌃⌥⌘T** (or hold **Right Option**) and speak. Your words go in when you finish, and **Esc** cancels. Speech is turned into text on your Mac by Apple's speech engine, or by Whisper if you download one of its models in Settings › Dictation › Speech Engine. Um, er and repeated words are tidied away, with **Use What I Said** to put back exactly what you said.
 - **Writing Tools.** Select text and press **⌃⌥⌘E** to rewrite it as Professional, Friendly, Formal or Concise, or to restructure, pull out key points, summarise or compose from a request. **Replace** puts the result in place of your selection.
 - **Your own Writing Tools commands.** Add up to six in Settings › Writing Tools › Writing Tools Commands, such as "Turn this into a bullet list". They show under the built-in ones.
 - **Your Words.** Add names, places and work terms in Settings › Type › Your Words. Type never marks them as typos, finishes them after the first three letters and spells them the way you wrote them. Dictation uses the same list.
+- **Your Phrases.** Type learns phrases you've written three times or more and offers them as soon as you start one. See them, save one as a snippet or forget it in Settings › Type › Your Phrases. They are worked out on your Mac and never contain a number or a day.
 - **Snippets.** Set up short codes in Settings › Type › Snippets. Type a code such as `;addr` and its text shows after it in grey; press **Tab** to swap it in. A snippet can run over several lines and fill in the date, time or day.
 - **Per-app tone.** Give each app or website its own tone (Casual, Neutral, Formal or your own words), so suggestions in Slack sound different from suggestions in Outlook.
-- **Your rules.** Turn Type off for any app or website, add your own instructions, and see how many words Atrium has completed for you. Type waits until you start typing on a new line before it suggests anything. It works in Microsoft Teams, Copilot, Messages and apps built on web technology such as Slack, Discord and Notion, and wakes itself up if one of them goes quiet.
+- **Your rules.** Turn Type off for any app or website, add your own instructions, and see how many words Tabsworth has completed for you. Type waits until you start typing on a new line before it suggests anything. It works in Microsoft Teams, Copilot, Messages and apps built on web technology such as Slack, Discord and Notion, and wakes itself up if one of them goes quiet.
 
 <p align="center">
-  <img src="docs/images/writing-tools.png" width="720" alt="The Writing Tools panel under a selected paragraph">
+  <img src="docs/images/writing-tools.png" width="720" alt="The Writing Tools panel with a professional rewrite of a rough message">
 </p>
 
 ## Screenshots
 
 <p align="center">
-  <img src="docs/images/editor.png" width="760" alt="Atrium's screenshot editor with an arrow, a box and numbered markers">
+  <img src="docs/images/editor.png" width="760" alt="Tabsworth's screenshot editor with an arrow, a label and a blurred email address">
 </p>
 
 - **Every kind of capture.** Area, window, full screen, repeat last area, delayed, and **scrolling capture** that scrolls a page one step at a time and stitches it into one tall image. It stops at the bottom by itself, and Esc keeps what it has so far.
@@ -61,8 +62,8 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 - **Edit a screenshot again.** **Recent Screenshots** (**⌃⌥⌘H**) keeps the last 20 screenshots you opened in the editor. Open one and every arrow, box and label is still there to move or change.
 - **Saved styles.** Keep your favourite arrow or box look as a style and pick it with one key (1 to 9).
 - **Hide Personal Info.** One click covers email addresses, phone numbers, card numbers, street addresses, passwords and API keys, IP addresses and faces with pixelate or black bars. Untick any you want to keep.
-- **Search your screenshots.** Press **⌃⌥⌘L** and type any word that appears *in* a screenshot. Atrium reads the text of your captures on your Mac.
-- **Screen recording.** Press **⌃⌥⌘5** for a record bar like the one in macOS: pick Window, Area or Screen, choose a microphone, mouse clicks, Mac sound and a countdown under Options, then press the red Record button. Trim it, then save as **MP4** or **GIF** with the file size shown before you save.
+- **Search your screenshots.** Press **⌃⌥⌘L** and type any word that appears *in* a screenshot. Tabsworth reads the text of your captures on your Mac.
+- **Screen recording.** Press **⌃⌥⌘5** for a record bar like the one in macOS: pick Window, Area or Screen, choose a microphone, mouse clicks, Mac sound and a countdown under Options, then press the red Record button. Turn on **Zoom In on Clicks** and the video moves in where you click, or show the keys you press, shortcuts only or all of them. Trim it, then save as **MP4** or **GIF** with the file size shown before you save.
 - **Handy extras.** Copy text from anything on screen (OCR), read QR codes, pin a capture on top of other windows, measure with the ruler and pick colours.
 
 <p align="center">
@@ -76,18 +77,19 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 ## Menu bar stats
 
 <p align="center">
-  <img src="docs/images/menubar-item.png" height="54" alt="Atrium's readings in the menu bar">
+  <img src="docs/images/menubar-item.png" height="54" alt="Tabsworth's readings in the menu bar">
 </p>
 
 - **Pick what shows, and how.** CPU, memory, disk, battery and network speed, in the order you like, in 17 styles: symbol and value, gauges, rings, level bars, a graph, value over label, pairs, capsules, Calm (shows nothing until something is busy), a Live Activity pill and more. Any reading can turn orange when it gets busy, and Settings shows each style as a picture on your own wallpaper colour.
 - **One item, or one for each reading.** Show each reading as its own menu bar item and ⌘-drag them wherever you like, with Standard, Compact or Tight spacing and a colour for each reading.
 - **A panel like Apple's menus.** Click the menu bar item for a drop-down panel in one of five styles: Full, Compact, Control Center, Widgets, or Menu List (like the Wi-Fi and Bluetooth menus). Its Capture module puts Area, Window, Screen and Record one click away.
-- **The detail behind each number.** Open a reading to see a graph over 1 minute, 10 minutes or 1 hour, the apps using the most of it, per-core load, memory pressure and swap, battery health and cycles, and plugged-in drives with an Eject button.
+- **The detail behind each number.** Open a reading to see a graph over 1 minute, 10 minutes or 1 hour, the apps using the most of it, per-core load, memory pressure and swap, battery health, cycles and level over the last 24 hours, and plugged-in drives with an Eject button.
 - **Bluetooth batteries.** See your AirPods (each earbud and the case), Magic Keyboard, Mouse and Trackpad in the panel, the widget or the menu bar.
-- **A desktop widget and Control Center.** Add Atrium's readings to your desktop or Notification Centre in three sizes; the large one also has your device batteries and buttons for a screenshot, a recording and Keep Awake. Put Keep Awake, Screenshot Area, Screenshot Window, Record Screen, Dictate and Writing Tools in Control Center or the menu bar from Control Center › Edit Controls.
+- **A desktop widget and Control Center.** Add Tabsworth's readings to your desktop or Notification Centre in three sizes; the large one also has your device batteries and buttons for a screenshot, a recording and Keep Awake. Put Keep Awake, Screenshot Area, Screenshot Window, Record Screen, Dictate and Writing Tools in Control Center or the menu bar from Control Center › Edit Controls.
 - **Alerts.** Get a notification when something needs you, such as the processor staying above 90% for 5 minutes, the battery falling below 20% or your AirPods running low. Choose your rules in Settings › Alerts.
-- **App-hog warning.** When an app uses lots of CPU for minutes on end, or too much memory while memory is tight, Atrium shows an orange dot and offers to quit it.
-- **Keep Awake.** One switch in the panel stops your Mac and display from sleeping for 15 minutes, an hour, two hours, until morning or until you turn it off, with a cup in the menu bar showing the time left. Settings › Keep Awake can also keep it on while Atrium records or while chosen apps are open, and it stops by itself when the battery runs low.
+- **Gentle reminders.** The panel shows when a macOS update is waiting and when your Mac last restarted. Turn on a reminder for either in Settings › Alerts. Tabsworth never updates or restarts your Mac by itself.
+- **App-hog warning.** When an app uses lots of CPU for minutes on end, or too much memory while memory is tight, Tabsworth shows an orange dot and offers to quit it.
+- **Keep Awake.** One switch in the panel stops your Mac and display from sleeping for 15 minutes, an hour, two hours, until morning or until you turn it off, with a cup in the menu bar showing the time left. Settings › Keep Awake can also keep it on while Tabsworth records or while chosen apps are open, and it stops by itself when the battery runs low.
 - **Your buttons, your order.** Choose which capture buttons come first in Settings › Drop-down Panel › Buttons. Everything else is in the panel's More menu, with its keyboard shortcut.
 
 <table>
@@ -105,9 +107,9 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 
 ## Getting started
 
-After you install Atrium, a short guide asks for two permissions, downloads the language model, offers to set up dictation and shows you a first suggestion. Then look for Atrium's icon at the top right of your screen: click it for the panel, or right-click it for Settings and Quit.
+After you install Tabsworth, a short guide asks for two permissions, downloads the language model, offers to set up dictation and shows you a first suggestion. Then look for Tabsworth's icon at the top right of your screen: click it for the panel, or right-click it for Settings and Quit.
 
-Settings is laid out like System Settings. Type in the search field at the top of the sidebar to find any setting, and each page opens with a picture of what it changes. Your licence and version are in the Atrium card at the top. To add the widget, click and hold the desktop, choose **Edit Widgets** and look for Atrium; Settings › General › Widgets & Control Center shows how.
+Settings is laid out like System Settings. Type in the search field at the top of the sidebar to find any setting, and each page opens with a picture of what it changes. Your licence and version are in the Tabsworth card at the top. To add the widget, click and hold the desktop, choose **Edit Widgets** and look for Tabsworth; Settings › General › Widgets & Control Center shows how.
 
 These keys work everywhere. You can change any of them in Settings.
 
@@ -129,40 +131,40 @@ These keys work everywhere. You can change any of them in Settings.
 
 Prefer the macOS keys? Settings › Screenshots › Shortcuts › **Use ⇧⌘3 and ⇧⌘4** puts screenshots on the keys you already know.
 
-**Shortcuts and Siri.** Atrium adds actions to the Shortcuts app: take a screenshot (area, window, full screen, scrolling, text or delayed), start or stop a recording, open Recent Screenshots, keep your Mac awake, start dictation, or turn Type on or off. The main ones also run by name from Spotlight or Siri.
+**Shortcuts and Siri.** Tabsworth adds actions to the Shortcuts app: take a screenshot (area, window, full screen, scrolling, text or delayed), start or stop a recording, open Recent Screenshots, keep your Mac awake, start dictation, or turn Type on or off. The main ones also run by name from Spotlight or Siri.
 
 ## How it works, and your privacy
 
-Atrium does its work on your Mac. Nothing you type and nothing you capture is sent anywhere.
+Tabsworth does its work on your Mac. Nothing you type and nothing you capture is sent anywhere.
 
 | | What happens |
 |---|---|
-| **Suggestions and Writing Tools** | Run on a language model on your Mac (MiniCPM5 or Qwen 3.5, through [llama.cpp](https://github.com/ggml-org/llama.cpp)), or on Apple Intelligence for Writing Tools. Atrium downloads the model once, during setup. After that, Type works with no internet connection. |
-| **Reading what you type** | Atrium uses macOS Accessibility to see the text around the cursor, so it can suggest the next words. Atrium stays out of password fields. |
+| **Suggestions and Writing Tools** | Run on a language model on your Mac (MiniCPM5 or Qwen 3.5, through [llama.cpp](https://github.com/ggml-org/llama.cpp)), or on Apple Intelligence for Writing Tools. Tabsworth downloads the model once, during setup. After that, Type works with no internet connection. |
+| **Reading what you type** | Tabsworth uses macOS Accessibility to see the text around the cursor, so it can suggest the next words. Tabsworth stays out of password fields. |
 | **Typing history** | Kept on your Mac, encrypted, to make suggestions more personal. You can see it, delete it or turn it off in Settings › Type. |
 | **Dictation (optional)** | Off until you turn it on. Apple's speech engine turns your voice into text on your Mac. macOS downloads its speech model once per language, the first time you dictate. If you choose Whisper instead, its model downloads from Hugging Face only when you click Download. Audio is never saved or sent anywhere, and dictation stays out of password fields. |
 | **Screenshots and search** | Saved where you choose. Text search and Hide Personal Info use Apple's on-device Vision framework. Recent Screenshots keeps its copies on your Mac, and you can turn it off or clear it in Settings › Screenshots › Editor. Annotate on iPad goes straight to your own iPad through Apple's Continuity. |
 | **iCloud sync (optional)** | Settings and shortcut keys can sync between your Macs through your own iCloud account. Which dictation engine you use stays on each Mac, since its model is downloaded there. Typing-history sync is a separate switch, off by default, and is end-to-end encrypted. |
-| **Crash reports (optional)** | Off until you turn them on in Settings › General. If Atrium crashes, the report stays on your Mac and Atrium shows it to you next time. Nothing is sent unless you choose **Open on GitHub…** and submit the issue yourself. A report never includes what you type, what's on screen or your Type history. |
-| **Network** | Atrium only goes online to download the model, to check for updates on this page, and for iCloud if you turn it on. There are no analytics and no accounts. |
+| **Crash reports (optional)** | Off until you turn them on in Settings › General. If Tabsworth crashes, the report stays on your Mac and Tabsworth shows it to you next time. Nothing is sent unless you choose **Open on GitHub…** and submit the issue yourself. A report never includes what you type, what's on screen or your Type history. |
+| **Network** | Tabsworth only goes online to download a model, to check for updates on this page, to check your licence key with Gumroad, and for iCloud if you turn it on. Without a key it never contacts Gumroad. With one, it checks about once a week, and sends the key and nothing you type or capture. There are no analytics and no accounts. |
 
-macOS asks for two permissions during setup: **Accessibility** (for Type) and **Screen Recording** (for screenshots, and for Type to read text in some apps). macOS asks for the microphone the first time you dictate or record with sound, and Atrium only listens while you're dictating or recording.
+Tabsworth needs two permissions, and the setup guide walks you through both: **Accessibility** (for Type) and **Screen Recording** (for screenshots, and for Type to read text in some apps). macOS 27.3 calls the first one **System & App Protection Override**, and you add Tabsworth to it yourself in System Settings. macOS asks for the microphone the first time you dictate or record with sound, and Tabsworth only listens while you're dictating or recording.
 
 ## Price
 
-Try Atrium free for 30 days. After that, a licence is a one-time purchase of **£14.99** from [Gumroad](https://patronus74.gumroad.com/l/atrium). There's no subscription, and one key works on up to 10 of your Macs. Enter it in Settings › Atrium. Without a key, the menu bar stats and Keep Awake stay free.
+Try Tabsworth free for 30 days. After that, a licence is a one-time purchase of **£14.99** from [Gumroad](https://patronus74.gumroad.com/l/atrium). There's no subscription, and one key works on up to 10 of your Macs. Enter it in Settings › Tabsworth. Without a key, the menu bar stats and Keep Awake stay free.
 
 ## Install
 
-1. Download **Atrium-x.y.z.dmg** from the [latest release](https://github.com/pat1990r/Atrium-releases/releases/latest) (under **Assets**).
-2. Open it and drag **Atrium** into **Applications**.
-3. Open Atrium from Applications. A short guide walks you through the two permissions, downloads the language model (about 1.6 GB) and shows you a first suggestion.
+1. [Download Tabsworth](https://github.com/pat1990r/Atrium-releases/releases/latest/download/Tabsworth.dmg).
+2. Open it and drag **Tabsworth** into **Applications**.
+3. Open Tabsworth from Applications. A short guide walks you through the two permissions, downloads the language model (about 1.6 GB) and shows you a first suggestion.
 
-Atrium is signed with an Apple Developer ID and notarised by Apple, so it opens without warnings.
+Tabsworth is signed with an Apple Developer ID and notarised by Apple, so it opens without warnings.
 
 ## Update
 
-Atrium updates itself. It checks this page once a day and offers new versions as they come out. To check now, open **Settings › Atrium › Check for Updates**.
+Tabsworth updates itself. It checks this page once a day and offers new versions as they come out. To check now, open **Settings › Tabsworth › Check for Updates**.
 
 ## System requirements
 
@@ -176,6 +178,6 @@ See the [release notes](https://github.com/pat1990r/Atrium-releases/releases) fo
 
 ## Feedback
 
-Found a problem or have an idea? [Open an issue](https://github.com/pat1990r/Atrium-releases/issues), or use **Report a Problem** in Settings › Atrium. If you turn on crash reports, Atrium also offers to fill in the issue for you after a crash.
+Found a problem or have an idea? [Open an issue](https://github.com/pat1990r/Atrium-releases/issues), or use **Report a Problem** in Settings › Tabsworth. If you turn on crash reports, Tabsworth also offers to fill in the issue for you after a crash.
 
-<sub>Atrium uses llama.cpp (MIT), MiniCPM5, Qwen 3.5 and Gemma (Apache 2.0), whisper.cpp (MIT), Whisper (MIT) and Sparkle (MIT). Full licences are in Settings › Atrium › Acknowledgements.</sub>
+<sub>Tabsworth uses llama.cpp (MIT), MiniCPM5, Qwen 3.5 and Gemma (Apache 2.0), whisper.cpp (MIT), Whisper (MIT) and Sparkle (MIT). Full licences are in Settings › Tabsworth › Acknowledgements.</sub>
