@@ -1,5 +1,18 @@
 # What's new in Atrium
 
+## 2.6 · 22 December 2026
+
+Type learns the phrases you write often, recordings zoom in on your clicks, and Atrium gets a look of its own.
+
+- **Your Phrases.** Type learns phrases you've written three times or more and offers them as soon as you start one. See them all in Settings › Type › Your Phrases, where you can save one as a snippet or forget it. They are worked out on your Mac from your saved writing, never contain a number or a day, and need "Remember what I write" to be on.
+- **Recordings that zoom in.** Turn on Zoom In on Clicks under Options in the record bar, and the video moves in where you click. You can change, add or remove each zoom before you save.
+- **Show your keystrokes.** Recordings can show the keys you press: shortcuts only, or all keys. Leave any of them out before you save. All Keys can show a password typed somewhere macOS doesn't protect, such as some Terminal prompts, so check before you share.
+- **Better recordings.** Large displays now save at the full frame rate, Type's grey suggestions stay out of screen recordings, and the trim window opens in front with a filmstrip to trim on.
+- **A battery graph.** Open Battery in the panel to see its level over the last 24 hours, or how much you used on each of the last 10 days.
+- **A restart reminder.** The panel shows when your Mac last restarted. Turn on the reminder in Settings › Alerts and choose after how many days. Atrium never restarts your Mac by itself.
+- **Grey text that lines up.** Suggestions now sit level with your own text in more apps, including Safari, Word, Mail, Outlook and WhatsApp. To do this, Type takes a small picture of the last few words you typed and throws it away straight after, so macOS shows its recording dot for a moment. Turn it off with "Line up with your text" in Settings › Type.
+- **Atrium's own touches.** A soft light at the top of the panel that warms as your Mac gets busy, a deep blue for switches and main buttons, small animations and friendlier words. Each has its own switch in Settings › General › Personality.
+
 ## 2.5.3 · 8 December 2026
 
 A fix for Type in Microsoft Teams.
