@@ -1,4 +1,14 @@
-# What's new in Atrium
+# What's new in Tabsworth
+
+Called Atrium until version 2.7.
+
+## 2.7 · 22 December 2026
+
+Atrium is now called Tabsworth.
+
+- **A new name and icon.** Everything else stays as it was: your licence, settings, permissions and updates carry over, and there's nothing to set up again. If you're updating, the app's file in your Applications folder is still named Atrium. It's the same app, so there's no need to download it again.
+- **Easier setup on macOS 27.3.** macOS no longer asks when an app needs the Accessibility permission, now called System & App Protection Override. The setup guide opens the right page in System Settings and lists the steps to follow there.
+- **Longer first recordings.** If you haven't recorded your screen yet, recordings now run for up to 5 minutes instead of 1. If you have, your length stays as it is, and you can change it in Settings › Recording.
 
 ## 2.6.1 · 22 December 2026
 
