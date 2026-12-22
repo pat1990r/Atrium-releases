@@ -2,6 +2,13 @@
 
 Called Atrium until version 2.7.
 
+## 2.7.1 · 22 December 2026
+
+Clearer setup steps for macOS 27.3.
+
+- **Permission steps that match your screen.** The setup guide and Settings now say what to do if Tabsworth isn't under Recently Requested, that there are five items to click OK beside, and, in the setup guide, how to undo Choose Apps if you clicked it by mistake.
+- **New web addresses.** Links in the app, and the place it looks for updates, now use Tabsworth's own page.
+
 ## 2.7 · 22 December 2026
 
 Atrium is now called Tabsworth.
