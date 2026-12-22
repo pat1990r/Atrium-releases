@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pat1990r/Atrium-releases/releases/latest"><img src="https://img.shields.io/github/v/release/pat1990r/Atrium-releases?label=download&style=for-the-badge&color=4353db" alt="Download the latest version"></a>
+  <a href="https://github.com/pat1990r/Tabsworth/releases/latest"><img src="https://img.shields.io/github/v/release/pat1990r/Tabsworth?label=download&style=for-the-badge&color=4353db" alt="Download the latest version"></a>
   &nbsp;
   <img src="https://img.shields.io/badge/macOS-26%20Tahoe%20or%20later-17171a?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 26 or later">
 </p>
@@ -156,7 +156,7 @@ Try Tabsworth free for 30 days. After that, a licence is a one-time purchase of 
 
 ## Install
 
-1. [Download Tabsworth](https://github.com/pat1990r/Atrium-releases/releases/latest/download/Tabsworth.dmg).
+1. [Download Tabsworth](https://github.com/pat1990r/Tabsworth/releases/latest/download/Tabsworth.dmg).
 2. Open it and drag **Tabsworth** into **Applications**.
 3. Open Tabsworth from Applications. A short guide walks you through the two permissions, downloads the language model (about 1.6 GB) and shows you a first suggestion.
 
@@ -174,10 +174,10 @@ Tabsworth updates itself. It checks this page once a day and offers new versions
 
 ## What's new
 
-See the [release notes](https://github.com/pat1990r/Atrium-releases/releases) for every version, or [CHANGELOG.md](CHANGELOG.md).
+See the [release notes](https://github.com/pat1990r/Tabsworth/releases) for every version, or [CHANGELOG.md](CHANGELOG.md).
 
 ## Feedback
 
-Found a problem or have an idea? [Open an issue](https://github.com/pat1990r/Atrium-releases/issues), or use **Report a Problem** in Settings › Tabsworth. If you turn on crash reports, Tabsworth also offers to fill in the issue for you after a crash.
+Found a problem or have an idea? [Open an issue](https://github.com/pat1990r/Tabsworth/issues), or use **Report a Problem** in Settings › Tabsworth. If you turn on crash reports, Tabsworth also offers to fill in the issue for you after a crash.
 
 <sub>Tabsworth uses llama.cpp (MIT), MiniCPM5, Qwen 3.5 and Gemma (Apache 2.0), whisper.cpp (MIT), Whisper (MIT) and Sparkle (MIT). Full licences are in Settings › Tabsworth › Acknowledgements.</sub>
