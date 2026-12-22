@@ -1,5 +1,12 @@
 # What's new in Atrium
 
+## 2.6.1 · 22 December 2026
+
+See when a macOS update is waiting.
+
+- **macOS updates in the panel.** When your Mac has found an update, a macOS Update row shows in the drop-down panel. Click it to open Software Update. To hide it, go to Settings › Drop-down Panel.
+- **An optional reminder.** Turn it on in Settings › Alerts to hear about an update that has been waiting for 14 days, or as many as you choose. It leaves out new major versions of macOS, and Atrium never downloads or installs an update itself.
+
 ## 2.6 · 22 December 2026
 
 Type learns the phrases you write often, recordings zoom in on your clicks, and Atrium gets a look of its own.
