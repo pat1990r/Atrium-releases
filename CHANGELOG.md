@@ -2,6 +2,18 @@
 
 Called Atrium until version 2.7.
 
+## 2.8 · 23 December 2026
+
+Email templates, a drop-down panel with Tabsworth's own look, and a warmer welcome.
+
+- **Email templates.** Press ⌃⌥⌘S in any app to open a small list of your templates, then press Return to put one in, with its bold text, links and lists. Pin the ones you use most, search by name, press ⌘Y for a preview, or press ⌘E to change one email with Writing Tools first. To save new text as a template, select it, open the list and press ⌘S. Add and edit them in Settings › Type › Templates and Snippets.
+- **Templates that fit the message.** If you select a message before you open the list, the closest template goes to the top. This is worked out on your Mac. Blanks such as {name} are asked for as the template goes in, and {date}, {time} and {day} fill themselves in.
+- **A new look for the panel.** A small bow tie sits at the top of the drop-down panel, with a soft glow that warms as your Mac gets busy, beside a line that finishes itself in grey. Turn it off in Settings › General › Personality.
+- **A bow tie in the menu bar.** If you use Tabsworth for Type or screenshots and don't want readings in the menu bar, choose Bow tie in Settings › Menu Bar.
+- **No scrolling in the panel.** On a smaller screen the panel now closes up its spacing or uses columns, so every section, Settings and Quit are always in view.
+- **Small touches.** A new hello in the setup guide, friendlier empty lists, a thank-you when you enter your licence, and a different bow tie for a few days a year. The seasonal ones have their own switch in Settings › General › Personality.
+- **Fixed:** ⌘C, ⌘V, ⌘X, ⌘A and ⌘Z now work in Tabsworth's own text boxes, such as those in Settings.
+
 ## 2.7.1 · 22 December 2026
 
 Clearer setup steps for macOS 27.3.
