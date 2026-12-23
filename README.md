@@ -20,7 +20,7 @@
 
 Tabsworth is a small, native menu bar app for macOS. It used to be called Atrium, and your settings, licence and screenshots carry over. It brings together three things you use all day:
 
-- **Type**: grey suggestions as you type, in any app, from a language model that runs on your Mac, plus your own words, snippets, Writing Tools and dictation.
+- **Type**: grey suggestions as you type, in any app, from a language model that runs on your Mac, plus email templates, your own words, snippets, Writing Tools and dictation.
 - **Screenshots**: area, window, screen and scrolling captures, an editor you can reopen later, markup on your iPad, text search and screen recording.
 - **Stats**: CPU, memory, disk, network and batteries (your AirPods too) in the menu bar, on your desktop and in Control Center, with alerts and a switch to keep your Mac awake.
 
@@ -41,9 +41,14 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 - **Your own Writing Tools commands.** Add up to six in Settings › Writing Tools › Writing Tools Commands, such as "Turn this into a bullet list". They show under the built-in ones.
 - **Your Words.** Add names, places and work terms in Settings › Type › Your Words. Type never marks them as typos, finishes them after the first three letters and spells them the way you wrote them. Dictation uses the same list.
 - **Your Phrases.** Type learns phrases you've written three times or more and offers them as soon as you start one. See them, save one as a snippet or forget it in Settings › Type › Your Phrases. They are worked out on your Mac and never contain a number or a day.
-- **Snippets.** Set up short codes in Settings › Type › Snippets. Type a code such as `;addr` and its text shows after it in grey; press **Tab** to swap it in. A snippet can run over several lines and fill in the date, time or day.
+- **Email templates.** Press **⌃⌥⌘S** in any app for a small list of emails you send often, then press Return to put one in with its bold text, links and lists. Pin the ones you use most, fill in blanks such as `{name}` as it goes in, and press **⌘E** to adjust one email with Writing Tools first. Select a message before you open the list and the closest template goes to the top, worked out on your Mac. Add yours in Settings › Type › Templates and Snippets.
+- **Snippets.** Set up short codes in Settings › Type › Templates and Snippets. Type a code such as `;addr` and its text shows after it in grey; press **Tab** to swap it in. A snippet can run over several lines and fill in the date, time or day.
 - **Per-app tone.** Give each app or website its own tone (Casual, Neutral, Formal or your own words), so suggestions in Slack sound different from suggestions in Outlook.
 - **Your rules.** Turn Type off for any app or website, add your own instructions, and see how many words Tabsworth has completed for you. Type waits until you start typing on a new line before it suggests anything. It works in Microsoft Teams, Copilot, Messages and apps built on web technology such as Slack, Discord and Notion, and wakes itself up if one of them goes quiet.
+
+<p align="center">
+  <img src="docs/images/templates.png" width="620" alt="The email templates list, with the best match at the top and a preview beside it">
+</p>
 
 <p align="center">
   <img src="docs/images/writing-tools.png" width="720" alt="The Writing Tools panel with a professional rewrite of a rough message">
@@ -80,9 +85,10 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
   <img src="docs/images/menubar-item.png" height="54" alt="Tabsworth's readings in the menu bar">
 </p>
 
-- **Pick what shows, and how.** CPU, memory, disk, battery and network speed, in the order you like, in 17 styles: symbol and value, gauges, rings, level bars, a graph, value over label, pairs, capsules, Calm (shows nothing until something is busy), a Live Activity pill and more. Any reading can turn orange when it gets busy, and Settings shows each style as a picture on your own wallpaper colour.
+- **Pick what shows, and how.** CPU, memory, disk, battery and network speed, in the order you like, in 18 styles: symbol and value, gauges, rings, level bars, a graph, value over label, pairs, capsules, Calm (one small gauge until something is busy), Bow tie (no readings at all), a Live Activity pill and more. Any reading can turn orange when it gets busy, and Settings shows each style as a picture on your own wallpaper colour.
 - **One item, or one for each reading.** Show each reading as its own menu bar item and ⌘-drag them wherever you like, with Standard, Compact or Tight spacing and a colour for each reading.
-- **A panel like Apple's menus.** Click the menu bar item for a drop-down panel in one of five styles: Full, Compact, Control Center, Widgets, or Menu List (like the Wi-Fi and Bluetooth menus). Its Capture module puts Area, Window, Screen and Record one click away.
+- **A panel like Apple's menus.** Click the menu bar item for a drop-down panel in one of five styles: Full, Compact, Control Center, Widgets, or Menu List (like the Wi-Fi and Bluetooth menus). Its Capture module puts Area, Window, Screen and Record one click away. It never scrolls: on a smaller screen it closes up or uses columns.
+- **A bow tie of its own.** A small bow tie at the top of the panel has a soft glow that warms as your Mac gets busy, and changes for a few days a year. Turn it off in Settings › General › Personality.
 - **The detail behind each number.** Open a reading to see a graph over 1 minute, 10 minutes or 1 hour, the apps using the most of it, per-core load, memory pressure and swap, battery health, cycles and level over the last 24 hours, and plugged-in drives with an Eject button.
 - **Bluetooth batteries.** See your AirPods (each earbud and the case), Magic Keyboard, Mouse and Trackpad in the panel, the widget or the menu bar.
 - **A desktop widget and Control Center.** Add Tabsworth's readings to your desktop or Notification Centre in three sizes; the large one also has your device batteries and buttons for a screenshot, a recording and Keep Awake. Put Keep Awake, Screenshot Area, Screenshot Window, Record Screen, Dictate and Writing Tools in Control Center or the menu bar from Control Center › Edit Controls.
@@ -118,6 +124,7 @@ These keys work everywhere. You can change any of them in Settings.
 | **Tab** / **⌥Tab** | Take the next word / the whole grey suggestion |
 | **⌃⌥⌘G** | Proofread the selected text |
 | **⌃⌥⌘E** | Writing Tools for the selected text |
+| **⌃⌥⌘S** | Open your email templates |
 | **⌃⌥⌘T**, or hold **Right Option** | Dictate (turn it on in the setup guide or Settings › Dictation) |
 | **⌃⌥⌘1** | Full screen screenshot |
 | **⌃⌥⌘2** | Area screenshot |
