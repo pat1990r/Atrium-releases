@@ -9,6 +9,7 @@ Smoother movement, clearer words, and safer recordings.
 - **Smoother everywhere.** The panel, small floating windows, the window picker and the editor's zoom now move and fade the same way. With Reduce Motion on, they fade instead of moving.
 - **Your work is safer.** If you quit or update while recording, the recording is saved first. If Tabsworth closes unexpectedly, the recording is waiting in the trim window when you open it again, apart from the last few seconds. Recordings also stop while there's still space to save them.
 - **One name for each tool.** Capture tools have the same names on buttons, in menus and in Settings, such as Capture selected area and Copy text or QR code from screen. Your keyboard shortcuts stay the same.
+- **Timed screenshots that wait for you.** Capture after a delay now asks for the area first, then counts down, so a menu you open is in the picture.
 - **Clearer messages.** When something goes wrong, Tabsworth says what happened and what to do next.
 - **Windows that behave alike.** Windows open in front of other apps, ⌘W closes them, and Search Screenshots and Recent Screenshots come back at the size and place you left them.
 - **Easier with the keyboard and VoiceOver.** Use the arrow keys and Return in Search Screenshots and Recent Screenshots. VoiceOver describes your screenshots, the marks on them, and Proofread and Writing Tools as they open. With Increase Contrast on, small text and buttons stand out more.
