@@ -2,7 +2,7 @@
 
 Called Atrium until version 2.7.
 
-## Next version · not released yet
+## 2.8.1 · 24 December 2026
 
 Smoother movement, clearer words, and safer recordings.
 
