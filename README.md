@@ -151,9 +151,9 @@ Tabsworth does its work on your Mac. Nothing you type and nothing you capture is
 | **Typing history** | Kept on your Mac, encrypted, to make suggestions more personal. You can see it, delete it or turn it off in Settings › Type. |
 | **Dictation (optional)** | Off until you turn it on. Apple's speech engine turns your voice into text on your Mac. macOS downloads its speech model once per language, the first time you dictate. If you choose Whisper instead, its model downloads from Hugging Face only when you click Download. Audio is never saved or sent anywhere, and dictation stays out of password fields. |
 | **Screenshots and search** | Saved where you choose. Text search and Hide Personal Info use Apple's on-device Vision framework. Recent Screenshots keeps its copies on your Mac, and you can turn it off or clear it in Settings › Screenshots › Editor. Annotate on iPad goes straight to your own iPad through Apple's Continuity. |
-| **iCloud sync (optional)** | Settings and shortcut keys can sync between your Macs through your own iCloud account. Which dictation engine you use stays on each Mac, since its model is downloaded there. Typing-history sync is a separate switch, off by default, and is end-to-end encrypted. |
+| **iCloud sync (optional)** | Settings and shortcut keys sync between your Macs through your own iCloud account. It's on from the start; turn it off in Settings › General. Which dictation engine you use stays on each Mac, since its model is downloaded there. Typing-history sync is a separate switch, off by default, and is end-to-end encrypted. |
 | **Crash reports (optional)** | Off until you turn them on in Settings › General. If Tabsworth crashes, the report stays on your Mac and Tabsworth shows it to you next time. Nothing is sent unless you choose **Open on GitHub…** and submit the issue yourself. A report never includes what you type, what's on screen or your Type history. |
-| **Network** | Tabsworth only goes online to download a model, to check for updates on this page, to check your licence key with Gumroad, and for iCloud if you turn it on. Without a key it never contacts Gumroad. With one, it checks about once a week, and sends the key and nothing you type or capture. There are no analytics and no accounts. |
+| **Network** | Tabsworth only goes online to download a model, to check for updates on this page, to check your licence key with Gumroad, and to sync your settings through your own iCloud, unless you turn that off. Without a key it never contacts Gumroad. With one, it checks about once a week, and sends the key and nothing you type or capture. There are no analytics and no accounts. |
 
 Tabsworth needs two permissions, and the setup guide walks you through both: **Accessibility** (for Type) and **Screen Recording** (for screenshots, and for Type to read text in some apps). macOS 27.3 calls the first one **System & App Protection Override**, and you add Tabsworth to it yourself in System Settings. macOS asks for the microphone the first time you dictate or record with sound, and Tabsworth only listens while you're dictating or recording.
 
@@ -176,7 +176,7 @@ Tabsworth updates itself. It checks this page once a day and offers new versions
 ## System requirements
 
 - **macOS 26 Tahoe** or later
-- A Mac with **Apple silicon** recommended, for fast suggestions
+- A Mac with **Apple silicon**. Tabsworth doesn't open on Intel Macs
 - About **2 GB** of free space for the suggestions model (3 GB for the Sharper one), plus about **3 GB** more if you add a Writing Tools model instead of using Apple Intelligence
 
 ## What's new
