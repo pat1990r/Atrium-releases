@@ -2,6 +2,19 @@
 
 Called Atrium until version 2.7.
 
+## Next version · not released yet
+
+Smoother movement, clearer words, and safer recordings.
+
+- **Smoother everywhere.** The panel, small floating windows, the window picker and the editor's zoom now move and fade the same way. With Reduce Motion on, they fade instead of moving.
+- **Your work is safer.** If you quit or update while recording, the recording is saved first. If Tabsworth closes unexpectedly, the recording is waiting in the trim window when you open it again, apart from the last few seconds. Recordings also stop while there's still space to save them.
+- **One name for each tool.** Capture tools have the same names on buttons, in menus and in Settings, such as Capture selected area and Copy text or QR code from screen. Your keyboard shortcuts stay the same.
+- **Clearer messages.** When something goes wrong, Tabsworth says what happened and what to do next.
+- **Windows that behave alike.** Windows open in front of other apps, ⌘W closes them, and Search Screenshots and Recent Screenshots come back at the size and place you left them.
+- **Easier with the keyboard and VoiceOver.** Use the arrow keys and Return in Search Screenshots and Recent Screenshots. VoiceOver describes your screenshots, the marks on them, and Proofread and Writing Tools as they open. With Increase Contrast on, small text and buttons stand out more.
+- **A bow tie beside your readings.** Switch on Bow tie in Settings › Menu Bar to show it next to your readings.
+- **Fixed:** Type and dictation settings could be lost when syncing between two Macs. A busy licence server could remove a paid key. A recording could be lost if you pressed Esc or if saving failed. Sound at the end of a recording could be cut off when the picture had stopped changing.
+
 ## 2.8 · 23 December 2026
 
 Email templates, a drop-down panel with Tabsworth's own look, and a warmer welcome.

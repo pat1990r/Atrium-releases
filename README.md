@@ -22,7 +22,7 @@ Tabsworth is a small, native menu bar app for macOS. It used to be called Atrium
 
 - **Type**: grey suggestions as you type, in any app, from a language model that runs on your Mac, plus email templates, your own words, snippets, Writing Tools and dictation.
 - **Screenshots**: area, window, screen and scrolling captures, an editor you can reopen later, markup on your iPad, text search and screen recording.
-- **Stats**: CPU, memory, disk, network and batteries (your AirPods too) in the menu bar, on your desktop and in Control Center, with alerts and a switch to keep your Mac awake.
+- **Stats**: CPU, memory, disk, network and batteries (your AirPods too) in the menu bar, on your desktop and in Control Centre, with alerts and a switch to keep your Mac awake.
 
 It looks and behaves like part of macOS: a drop-down panel like Apple's own menus, Settings laid out like System Settings, no Dock icon, and nothing in the way until you need it.
 
@@ -69,7 +69,7 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 - **Hide Personal Info.** One click covers email addresses, phone numbers, card numbers, street addresses, passwords and API keys, IP addresses and faces with pixelate or black bars. Untick any you want to keep.
 - **Search your screenshots.** Press **⌃⌥⌘L** and type any word that appears *in* a screenshot. Tabsworth reads the text of your captures on your Mac.
 - **Screen recording.** Press **⌃⌥⌘5** for a record bar like the one in macOS: pick Window, Area or Screen, choose a microphone, mouse clicks, Mac sound and a countdown under Options, then press the red Record button. Turn on **Zoom In on Clicks** and the video moves in where you click, or show the keys you press, shortcuts only or all of them. Trim it, then save as **MP4** or **GIF** with the file size shown before you save.
-- **Handy extras.** Copy text from anything on screen (OCR), read QR codes, pin a capture on top of other windows, measure with the ruler and pick colours.
+- **Handy extras.** Copy text or a QR code from anything on screen, pin a capture on top of other windows, measure with the ruler and pick colours.
 
 <p align="center">
   <img src="docs/images/loupe.png" width="640" alt="Selecting an area, with the magnifier and the selection's size beside the pointer">
@@ -85,13 +85,13 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
   <img src="docs/images/menubar-item.png" height="54" alt="Tabsworth's readings in the menu bar">
 </p>
 
-- **Pick what shows, and how.** CPU, memory, disk, battery and network speed, in the order you like, in 18 styles: symbol and value, gauges, rings, level bars, a graph, value over label, pairs, capsules, Calm (one small gauge until something is busy), Bow tie (no readings at all), a Live Activity pill and more. Any reading can turn orange when it gets busy, and Settings shows each style as a picture on your own wallpaper colour.
+- **Pick what shows, and how.** CPU, memory, disk, battery and network speed, in the order you like, in 18 styles: symbol and value, gauges, rings, level bars, a graph, value over label, pairs, capsules, Calm (one small gauge until something is busy), Bow tie (no readings at all, or switch the bow tie on beside them), a Live Activity pill and more. Any reading can turn orange when it gets busy, and Settings shows each style as a picture on your own wallpaper colour.
 - **One item, or one for each reading.** Show each reading as its own menu bar item and ⌘-drag them wherever you like, with Standard, Compact or Tight spacing and a colour for each reading.
-- **A panel like Apple's menus.** Click the menu bar item for a drop-down panel in one of five styles: Full, Compact, Control Center, Widgets, or Menu List (like the Wi-Fi and Bluetooth menus). Its Capture module puts Area, Window, Screen and Record one click away. It never scrolls: on a smaller screen it closes up or uses columns.
+- **A panel like Apple's menus.** Click the menu bar item for a drop-down panel in one of five styles: Full, Compact, Control Centre, Widgets, or Menu List (like the Wi-Fi and Bluetooth menus). Its Capture module puts Area, Window, Screen and Record one click away. It never scrolls: on a smaller screen it closes up or uses columns.
 - **A bow tie of its own.** A small bow tie at the top of the panel has a soft glow that warms as your Mac gets busy, and changes for a few days a year. Turn it off in Settings › General › Personality.
 - **The detail behind each number.** Open a reading to see a graph over 1 minute, 10 minutes or 1 hour, the apps using the most of it, per-core load, memory pressure and swap, battery health, cycles and level over the last 24 hours, and plugged-in drives with an Eject button.
 - **Bluetooth batteries.** See your AirPods (each earbud and the case), Magic Keyboard, Mouse and Trackpad in the panel, the widget or the menu bar.
-- **A desktop widget and Control Center.** Add Tabsworth's readings to your desktop or Notification Centre in three sizes; the large one also has your device batteries and buttons for a screenshot, a recording and Keep Awake. Put Keep Awake, Screenshot Area, Screenshot Window, Record Screen, Dictate and Writing Tools in Control Center or the menu bar from Control Center › Edit Controls.
+- **A desktop widget and Control Centre.** Add Tabsworth's readings to your desktop or Notification Centre in three sizes; the large one also has your device batteries and buttons for a screenshot, a recording and Keep Awake. Put Keep Awake, Screenshot Area, Screenshot Window, Record Screen, Dictate and Writing Tools in Control Centre or the menu bar from Control Centre › Edit Controls.
 - **Alerts.** Get a notification when something needs you, such as the processor staying above 90% for 5 minutes, the battery falling below 20% or your AirPods running low. Choose your rules in Settings › Alerts.
 - **Gentle reminders.** The panel shows when a macOS update is waiting and when your Mac last restarted. Turn on a reminder for either in Settings › Alerts. Tabsworth never updates or restarts your Mac by itself.
 - **App-hog warning.** When an app uses lots of CPU for minutes on end, or too much memory while memory is tight, Tabsworth shows an orange dot and offers to quit it.
@@ -115,7 +115,7 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 
 After you install Tabsworth, a short guide asks for two permissions, downloads the language model, offers to set up dictation and shows you a first suggestion. Then look for Tabsworth's icon at the top right of your screen: click it for the panel, or right-click it for Settings and Quit.
 
-Settings is laid out like System Settings. Type in the search field at the top of the sidebar to find any setting, and each page opens with a picture of what it changes. Your licence and version are in the Tabsworth card at the top. To add the widget, click and hold the desktop, choose **Edit Widgets** and look for Tabsworth; Settings › General › Widgets & Control Center shows how.
+Settings is laid out like System Settings. Type in the search field at the top of the sidebar to find any setting, and each page opens with a picture of what it changes. Your licence and version are in the Tabsworth card at the top. To add the widget, click and hold the desktop, choose **Edit Widgets** and look for Tabsworth; Settings › General › Widgets & Control Centre shows how.
 
 These keys work everywhere. You can change any of them in Settings.
 
@@ -126,10 +126,10 @@ These keys work everywhere. You can change any of them in Settings.
 | **⌃⌥⌘E** | Writing Tools for the selected text |
 | **⌃⌥⌘S** | Open your email templates |
 | **⌃⌥⌘T**, or hold **Right Option** | Dictate (turn it on in the setup guide or Settings › Dictation) |
-| **⌃⌥⌘1** | Full screen screenshot |
-| **⌃⌥⌘2** | Area screenshot |
-| **⌃⌥⌘3** | Screenshot of any window |
-| **⌃⌥⌘4** | Scrolling screenshot |
+| **⌃⌥⌘1** | Capture the entire screen |
+| **⌃⌥⌘2** | Capture a selected area |
+| **⌃⌥⌘3** | Capture a window |
+| **⌃⌥⌘4** | Scrolling capture |
 | **⌃⌥⌘O** | Copy the text (or QR code) from part of the screen |
 | **⌃⌥⌘5** | Record the screen |
 | **⌃⌥⌘L** | Search your screenshots |
@@ -138,7 +138,7 @@ These keys work everywhere. You can change any of them in Settings.
 
 Prefer the macOS keys? Settings › Screenshots › Shortcuts › **Use ⇧⌘3 and ⇧⌘4** puts screenshots on the keys you already know.
 
-**Shortcuts and Siri.** Tabsworth adds actions to the Shortcuts app: take a screenshot (area, window, full screen, scrolling, text or delayed), start or stop a recording, open Recent Screenshots, keep your Mac awake, start dictation, or turn Type on or off. The main ones also run by name from Spotlight or Siri.
+**Shortcuts and Siri.** Tabsworth adds actions to the Shortcuts app: take a screenshot (area, window, front window, full screen, scrolling, text or QR code, or delayed), start or stop a recording, open Recent Screenshots, keep your Mac awake, start dictation, or turn Type on or off. The main ones also run by name from Spotlight or Siri.
 
 ## How it works, and your privacy
 
