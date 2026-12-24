@@ -2,6 +2,20 @@
 
 Called Atrium until version 2.7.
 
+## 2.8.1 · 24 December 2026
+
+Smoother movement, clearer words, and safer recordings.
+
+- **Smoother everywhere.** The panel, the window picker and the editor's zoom now move the same way, and small floating windows fade away as menus do. With Reduce Motion on, things fade instead of moving.
+- **Your work is safer.** If you quit or update while recording, the recording is saved first. If Tabsworth closes unexpectedly, the recording is waiting in the trim window when you open it again, apart from the last few seconds. Recordings also stop while there's still space to save them.
+- **One name for each tool.** Capture tools have the same names on buttons, in menus and in Settings, such as Capture selected area and Copy text or QR code from screen. Your keyboard shortcuts stay the same.
+- **Timed screenshots that wait for you.** Capture after a delay now asks for the area first, then counts down, so a menu you open is in the picture.
+- **Clearer messages.** When something goes wrong, Tabsworth says what happened and what to do next.
+- **Windows that behave alike.** Windows open in front of other apps, ⌘W closes them, the keyboard goes back to the app you were using, and Search Screenshots and Recent Screenshots come back at the size and place you left them.
+- **Easier with the keyboard and VoiceOver.** Use the arrow keys and Return in Search Screenshots and Recent Screenshots. VoiceOver describes your screenshots, the marks on them, and Proofread and Writing Tools as they open. With Increase Contrast on, small text and buttons stand out more.
+- **A bow tie beside your readings.** Switch on Bow tie in Settings › Menu Bar to show it next to your readings.
+- **Fixed:** Type and dictation settings could be lost when syncing between two Macs. A busy licence server could remove a paid key. A recording could be lost if you pressed Esc or if saving failed. An older copy of the app left open beside a newer one made dictation type everything twice; now only the newer one runs. Dark Mode pictures in Settings are dark. Sound at the end of a recording could be cut off when the picture had stopped changing.
+
 ## 2.8 · 23 December 2026
 
 Email templates, a drop-down panel with Tabsworth's own look, and a warmer welcome.
