@@ -2,6 +2,13 @@
 
 Called Atrium until version 2.7.
 
+## 2.8.3 · 25 December 2026
+
+The setup guide now shows what Tabsworth costs and where to buy it.
+
+- **Buy or enter a key from the guide.** The first page has a Buy Licence link. The last page shows how long your free trial has left, the price, and buttons to buy a licence or enter your key.
+- **What stays free.** The guide now says that Mac stats and Keep Awake are always free.
+
 ## 2.8.2 · 25 December 2026
 
 A new setup guide that sets up only the features you want.
