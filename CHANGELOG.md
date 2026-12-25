@@ -2,6 +2,19 @@
 
 Called Atrium until version 2.7.
 
+## 2.8.2 · 25 December 2026
+
+A new setup guide that sets up only the features you want.
+
+- **Pick your features.** Choose from Mac stats, Type, screenshots and recording, and dictation. Each one you pick gets its own page, with a moving picture of what it does, tips and a link to its full guide. What you leave out stays off, and Tabsworth doesn't ask permission for it.
+- **You choose iCloud sync.** On a new Mac, nothing syncs until you say so. If your settings are already in iCloud, bring them over or start fresh. If you already sync, nothing changes.
+- **Choose what to watch.** Pick the readings and the style for your menu bar, and see them live as you choose.
+- **A model that suits your Mac.** The guide recommends a language model for your Mac's memory, warns you if there isn't enough space, and tells you when Type is ready.
+- **See it again.** Open the whole guide, or one feature's page, in Settings › General.
+- **More switches.** Turn off Mac stats in Settings › Menu Bar, or screenshots and recording in Settings › Screenshots.
+- **Small things:** you can enter a licence key on the first page, and the guide helps if your menu bar is too full to show Tabsworth. Settings now says how often your licence key is checked.
+- **Fixed:** a permission message could appear over the welcome page before you'd chosen anything.
+
 ## 2.8.1 · 24 December 2026
 
 Smoother movement, clearer words, and safer recordings.
